@@ -1,8 +1,23 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-11-28T15:38Z",
+ "updated": "2026-11-29T15:40Z",
  "items": [
+  {
+   "id": "63fc46a0af3e",
+   "title": "Cyprus needs a new energy strategy before it is too late",
+   "link": "https://cyprus-mail.com/2026/11/29/cyprus-needs-a-new-energy-strategy-before-it-is-too-late",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-11-29",
+   "summary": "The original arguments for importing natural gas have changed fundamentally. Without a credible new strategy, Cyprus risks electricity shortages, continuing high costs and further wasted investment. Cyprus urgently…",
+   "sectors": [
+    "energy",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "1df2908f551e",
    "title": "Cyprus energy: what we need to do",
@@ -3197,7 +3212,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "name": "Cyprus Mail: tourism",
