@@ -1,7 +1,21 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-11-28T15:42Z",
+ "updated": "2026-11-29T15:43Z",
  "items": [
+  {
+   "id": "2fc140e7e8a2",
+   "title": "The race between technological progress and degrowth",
+   "link": "https://doi.org/10.1016/j.ecolecon.2026.109322",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-11-28",
+   "summary": "Ecological Economics · Marc Morgan, Marco Ranaldi",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "development-inequality"
+   ]
+  },
   {
    "id": "799ee34c2dbf",
    "title": "Why time poverty is a business problem",
@@ -2859,13 +2873,13 @@ window.AKADIMIA_FEED = {
   },
   {
    "name": "LSE Business Review",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 6
   },
   {
    "name": "LSE International Development",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 3
   },
   {
    "name": "Carbon Brief",
