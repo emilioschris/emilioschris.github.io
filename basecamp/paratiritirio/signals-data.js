@@ -1,8 +1,92 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-11-29T15:40Z",
+ "updated": "2026-11-30T19:26Z",
  "items": [
+  {
+   "id": "7d3a89aa6740",
+   "title": "Europe has one savings market. Cyprus savers are stuck in a corner of it.",
+   "link": "https://cyprus-mail.com/2026/11/30/europe-has-one-savings-market-cyprus-savers-are-stuck-in-a-corner-of-it",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-11-30",
+   "summary": "Cypriots earn some of the lowest returns on their savings in the euro area, even though they live in a single EU market where a licensed bank in from across Europe can legally take their money. A Limassol-based savings…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "7ba0db2c9cc9",
+   "title": "AI likened to God coming down to earth",
+   "link": "https://cyprus-mail.com/2026/11/30/ai-likened-to-god-coming-down-to-earth",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-11-30",
+   "summary": "When Antonis Polemitis, CEO of the University of Nicosia (UNIC), addressed the first Business Leaders’ Summit 10 years ago, he told the audience that we should prepare for AI. And that was not a time when AI was in the…",
+   "sectors": [
+    "tech",
+    "education"
+   ],
+   "districts": [
+    "nicosia"
+   ],
+   "entries": [
+    "unic"
+   ]
+  },
+  {
+   "id": "7c7b080ac186",
+   "title": "Bank of Cyprus CEO calls for reforms and long-term vision to sustain growth",
+   "link": "https://cyprus-mail.com/2026/11/30/bank-of-cyprus-ceo-calls-for-reforms-and-long-term-vision-to-sustain-growth",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-11-30",
+   "summary": "Cyprus must build on its economic recovery by addressing structural weaknesses, attracting more international businesses and workers, improving energy security and embracing technology, Bank of Cyprus chief executive…",
+   "sectors": [
+    "tech",
+    "energy",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "10cf035ef5f3",
+   "title": "The €3.47bn mortgage map of Cyprus and where the big money lies",
+   "link": "https://cyprus-mail.com/2026/11/30/the-e3-47bn-mortgage-map-of-cyprus-and-where-the-big-money-lies",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-11-30",
+   "summary": "Property mortgages registered in Cyprus reached €3.47 billion in the first ten months of 2026, with Nicosia leading in the number of registrations and Limassol accounting for nearly 40 per cent of their total value…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "nicosia",
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "7a983a549daa",
+   "title": "What the world’s biggest ship registry could mean for Cyprus",
+   "link": "https://cyprusprofile.com/articles/what-the-worlds-biggest-ship-registry-could-mean-for-cyprus",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-11-30",
+   "summary": "According to the latest annual Lloyd’s List rankings, published on November 26, Liberia remains the world’s largest flag state by gross tonnage (GT), followed by the Marshall Islands and Panama. Liberia first overtook…",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "63fc46a0af3e",
    "title": "Cyprus needs a new energy strategy before it is too late",
@@ -154,6 +238,21 @@ PARATIRITIRIO.signals = {
     "tourism",
     "tech",
     "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "0d6872cdef23",
+   "title": "Cyprus looks to turn Indian shipping ties into investment",
+   "link": "https://cyprusprofile.com/articles/cyprus-looks-to-turn-indian-shipping-ties-into-investment",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-11-27",
+   "summary": "The visit, which took Hadjimanolis to Mumbai, Kochi and New Delhi, focused on turning the strategic partnership between Cyprus and India into commercial agreements, joint business ventures and investment opportunities…",
+   "sectors": [
+    "shipping",
+    "finance"
    ],
    "districts": [],
    "entries": []
@@ -312,7 +411,7 @@ PARATIRITIRIO.signals = {
    "title": "Eurobank pledges support for Cyprus’ energy transition",
    "link": "https://cyprus-mail.com/2026/11/25/eurobank-pledges-support-for-cyprus-energy-transition",
    "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
+   "feed": "Cyprus Mail: energy",
    "date": "2026-11-25",
    "summary": "Eurobank has reaffirmed its commitment to financing projects supporting Cyprus’ energy transition and economic development, highlighting the importance of strategic infrastructure and regional partnerships at the 14th…",
    "sectors": [
@@ -396,6 +495,22 @@ PARATIRITIRIO.signals = {
    "date": "2026-11-25",
    "summary": "The Cyprus Stock Exchange (CSE) on Wednesday announced that it approved the listing of €50 million in 13-week government treasury bills issued by the Republic of Cyprus, with trading scheduled to begin on November 27…",
    "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "493e1a766863",
+   "title": "Cyprus startup ecosystem tops 524 firms and €1bn in private funding",
+   "link": "https://cyprusprofile.com/articles/cyprus-startup-ecosystem-tops-524-firms-and-1bn-in-private-funding",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-11-25",
+   "summary": "Cyprus startup sector valued at €4bn, mapping shows The analysis identified 123 deep technology startups, more than 120 investors, 25 support programmes and 78 universities and research institutions operating across the…",
+   "sectors": [
+    "tech",
+    "education",
     "finance"
    ],
    "districts": [],
@@ -3247,7 +3362,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 1
+   "count": 4
   },
   {
    "name": "Cyprus Shipping News",
