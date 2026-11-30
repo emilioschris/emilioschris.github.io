@@ -1,7 +1,33 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-11-29T15:43Z",
+ "updated": "2026-11-30T19:31Z",
  "items": [
+  {
+   "id": "9769c2bd5163",
+   "title": "UK-EU ETS linking: what are the economic benefits and what comes next?",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/uk-eu-ets-linking-what-are-the-economic-benefits-and-what-comes-next/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-11-30",
+   "summary": "Analysis by Luca Taschini and Josh Burke suggests that linking the UK and EU emissions trading systems could cut the annual cost of meeting emissions caps by £80–90 million, with around 95% of the gains accruing to the…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "ccb62f839182",
+   "title": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+   "link": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-11-30",
+   "summary": "After a snap election in Spain, the centre-left government of prime minister Pedro Sánchez is set to be replaced by…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
   {
    "id": "2fc140e7e8a2",
    "title": "The race between technological progress and degrowth",
@@ -2644,7 +2670,7 @@ window.AKADIMIA_FEED = {
     "source": "Michael Grubb",
     "school": "ucl",
     "date": "2026-07-02",
-    "summary": "Asian Economic Papers · Guy S. Liu, Michael J. Grubb, Jinke Li",
+    "summary": "Asian Economic Papers · Guy Liu, Michael J. Grubb, Jinke Li",
     "kind": "research",
     "topics": [
      "energy-climate"
@@ -2864,7 +2890,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "name": "Grantham Research Institute: publications",
@@ -2874,7 +2900,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "name": "LSE International Development",
@@ -2884,7 +2910,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Carbon Brief",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "Bank Underground (Bank of England staff blog)",
