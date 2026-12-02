@@ -1,7 +1,20 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-11-30T19:31Z",
+ "updated": "2026-12-02T03:08Z",
  "items": [
+  {
+   "id": "694e00cd86d7",
+   "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
+   "link": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-01",
+   "summary": "The “super El Niño” currently underway in the Pacific Ocean has been made stronger and more likely by human-caused climate…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
   {
    "id": "9769c2bd5163",
    "title": "UK-EU ETS linking: what are the economic benefits and what comes next?",
@@ -26,6 +39,20 @@ window.AKADIMIA_FEED = {
    "kind": "news",
    "topics": [
     "energy-climate"
+   ]
+  },
+  {
+   "id": "3bce75e340f5",
+   "title": "The Hidden Carbon Burden of Digitalization: Rebound Effects Limit Its Global Climate Mitigation Potential",
+   "link": "https://doi.org/10.1021/acs.est.6c06154",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-11-30",
+   "summary": "Environmental Science & Technology · Lin Yang, Simin Huang, Wenhui Zhao et al.",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "development-inequality"
    ]
   },
   {
@@ -2890,7 +2917,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "Grantham Research Institute: publications",
@@ -2930,7 +2957,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 27
+   "count": 26
   },
   {
    "name": "Skidmore research (via OpenAlex)",
