@@ -1,8 +1,69 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-11-30T19:26Z",
+ "updated": "2026-12-02T02:54Z",
  "items": [
+  {
+   "id": "5cd5f07cac3b",
+   "title": "The 2030 electricity crisis: Can Article 34 and Dhekelia prevent blackouts?",
+   "link": "https://cyprus-mail.com/2026/12/01/the-2030-electricity-crisis-can-article-34-and-dhekelia-prevent-blackouts",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-01",
+   "summary": "Cyprus faces a serious electricity-security challenge from January 2030. Approximately 720 MW of ageing generating capacity at Dhekelia and Vasilikos is affected by environmental derogations expiring at the end of 2029…",
+   "sectors": [
+    "energy"
+   ],
+   "districts": [
+    "larnaca"
+   ],
+   "entries": [
+    "vasilikos-lng"
+   ]
+  },
+  {
+   "id": "7dafc51160bc",
+   "title": "AI and autonomous driving set to reshape car industry, says Pilakoutas",
+   "link": "https://cyprus-mail.com/2026/12/01/ai-and-autonomous-driving-set-to-reshape-car-industry-says-pilakoutas",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-01",
+   "summary": "The future of Cyprus’ automotive industry will depend on stronger regulation of imported used vehicles, investment in technology and workforce training, and the ability of businesses to adapt to artificial intelligence…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "2ebe83315950",
+   "title": "CSC’s inaugural “Global Shipping Minds” Summit brought international shipping leaders together to tackle the industry’s biggest challenges",
+   "link": "https://cyprusshippingnews.com/2026/12/01/cscs-inaugural-global-shipping-minds-summit-brought-international-shipping-leaders-together-to-tackle-the-industrys-biggest-challenges/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-01",
+   "summary": "The Cyprus Shipping Chamber (CSC) successfully held its inaugural “Global Shipping Minds” Summit on 27 November 2026 at the Parklane […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "d4b894883e06",
+   "title": "Liberia tops global ship registry rankings for fourth consecutive year",
+   "link": "https://cyprusshippingnews.com/2026/12/01/liberia-tops-global-ship-registry-rankings-for-fourth-consecutive-year/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-01",
+   "summary": "The world’s largest ship registry extends its lead as closer bilateral ties between Liberia and Cyprus open up opportunities for […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "7d3a89aa6740",
    "title": "Europe has one savings market. Cyprus savers are stuck in a corner of it.",
@@ -3327,7 +3388,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -3337,7 +3398,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 10
+   "count": 8
   },
   {
    "name": "Invest Cyprus",
@@ -3367,7 +3428,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 0
+   "count": 2
   }
  ]
 };
