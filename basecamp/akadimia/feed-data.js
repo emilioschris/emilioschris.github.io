@@ -1,7 +1,59 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-02T03:08Z",
+ "updated": "2026-12-03T07:53Z",
  "items": [
+  {
+   "id": "cfc7f074baa6",
+   "title": "News about the Institute’s Director",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/news-about-the-institutes-director/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-02",
+   "summary": "Professor Elizabeth Robinson’s tenure as Director of the Grantham Research Institute on Climate Change and the Environment at LSE will...",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "a106705bb8ce",
+   "title": "Sharing climate information with the entrepreneurs who shaped research in South Africa",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/sharing-climate-information-with-the-entrepreneurs-who-shaped-research-in-south-africa/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-02",
+   "summary": "This commentary follows up on the impacts of creating and distributing locally-appropriate weather and climate information posters with South African entrepreneurs prior to the 2026/27 summer.",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "33b612f11cb4",
+   "title": "We’re hiring a Finance and Operations Manager",
+   "link": "https://ourworldindata.org/were-hiring-a-finance-and-operations-manager",
+   "source": "Our World in Data",
+   "school": null,
+   "date": "2026-12-02",
+   "summary": "We’re hiring a Finance and Operations Manager to lead our finance function and make sure our organization is well run as our work grows.",
+   "kind": "data",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "a23bf569edf3",
+   "title": "Practice Briefing: Investing in corporate sale-and-leasebacks (Part II) – counterparty selection and negotiation",
+   "link": "https://doi.org/10.1108/jpif-10-2026-0238",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-02",
+   "summary": "Journal of Property Investment and Finance · Thomas Wiegelmann",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "694e00cd86d7",
    "title": "Climate change has made powerful El Niño ‘6.5 times more likely’",
@@ -13,6 +65,58 @@ window.AKADIMIA_FEED = {
    "kind": "news",
    "topics": [
     "energy-climate"
+   ]
+  },
+  {
+   "id": "520d916edbd2",
+   "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+   "link": "https://doi.org/10.1257/aer.20240338",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-01",
+   "summary": "American Economic Review · Alan Olivi, Vincent Sterk, Dajana Xhani",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "3afba2220933",
+   "title": "Government-Guided Funds, Financing Constraints and Corporate Digital Transformation: Evidence from Chinese Listed Companies",
+   "link": "https://doi.org/10.54254/2754-1169/2026.39650",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-01",
+   "summary": "Advances in Economics Management and Political Sciences · Xunru Zhou",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "2fbf64f79c21",
+   "title": "Computational Analysis of Social Media Sentiment Diffusion and Its Effects on Irrational Trading Decisions among Retail Investors",
+   "link": "https://doi.org/10.54254/2753-8818/2026.39645",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-01",
+   "summary": "Theoretical and Natural Science · Yuetong Yang",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "1229caf5c887",
+   "title": "A framework for pricing and hedging short-term binary prediction markets",
+   "link": "https://doi.org/10.1186/s40854-026-00992-z",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-01",
+   "summary": "Financial Innovation · Gabriel Borrageiro",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
    ]
   },
   {
@@ -2917,7 +3021,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 6
+   "count": 7
   },
   {
    "name": "Grantham Research Institute: publications",
@@ -2927,7 +3031,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "LSE International Development",
@@ -2957,7 +3061,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 26
+   "count": 28
   },
   {
    "name": "Skidmore research (via OpenAlex)",
