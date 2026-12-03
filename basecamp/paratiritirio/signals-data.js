@@ -1,8 +1,131 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-02T02:54Z",
+ "updated": "2026-12-03T07:42Z",
  "items": [
+  {
+   "id": "ba9559938d01",
+   "title": "Latest Central Bank of Cyprus Survey reaffirms Ship Management as a pillar of the Cyprus Economy and a Driver of Sustained Growth",
+   "link": "https://cyprusshippingnews.com/2026/12/03/latest-central-bank-of-cyprus-survey-reaffirms-ship-management-as-a-pillar-of-the-cyprus-economy-and-a-driver-of-sustained-growth/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-03",
+   "summary": "The Cyprus Shipping Chamber welcomes the particularly positive results of the Ship Management Survey published by the Central Bank of […]",
+   "sectors": [
+    "shipping",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "shipmanagement",
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "f26acbedd6ee",
+   "title": "More than 1 in 10 in Cyprus struggle to afford home heating",
+   "link": "https://cyprus-mail.com/2026/12/02/more-than-1-in-10-in-cyprus-struggle-to-afford-home-heating",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-02",
+   "summary": "Cyprus recorded a higher proportion of people unable to afford to keep their homes adequately warm than the EU average in 2025, with 11.3 per cent of the population affected, according to figures published by Eurostat…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "a9bbc9b8dd55",
+   "title": "Cyprus must plan beyond renewables, former CERA chairman warns",
+   "link": "https://cyprus-mail.com/2026/12/02/cyprus-must-plan-beyond-renewables-former-cera-chairman-warns",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-02",
+   "summary": "The failure of the COP31 climate summit in Antalya to secure a comprehensive political agreement exposed the difficulties facing international efforts to tackle climate change, energy systems expert and former Cyprus…",
+   "sectors": [
+    "energy"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "3522ae9be3d9",
+   "title": "Cyprus tourism looks to longer summers as Koumis eyes recovery in 2027",
+   "link": "https://cyprus-mail.com/2026/12/02/cyprus-tourism-looks-to-longer-summers-as-koumis-eyes-recovery-in-2027",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-02",
+   "summary": "Cyprus’ tourism industry could benefit from a longer summer season and increased capacity from major tour operators in 2027, Deputy Tourism Minister Kostas Koumis said on Wednesday, expressing cautious optimism over…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "4e4db0d4d5bf",
+   "title": "From winter flights to AI tools, Cyprus maps out tourism’s next decade",
+   "link": "https://cyprus-mail.com/2026/12/02/cyprus-tourism-sets-out-five-priorities-as-industry-looks-to-2027-recovery",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-02",
+   "summary": "Cyprus’ tourism sector must focus on strengthening its competitiveness, upgrading infrastructure and embracing sustainability and technology, Deputy Minister of Tourism Kostas Koumis said on Wednesday, as industry…",
+   "sectors": [
+    "tourism",
+    "tech",
+    "infrastructure"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "36f36850fa9e",
+   "title": "Cypriot businesses benefit from over €90m in City of Dreams spending",
+   "link": "https://cyprus-mail.com/2026/12/02/cypriot-businesses-benefit-from-over-e90m-in-city-of-dreams-spending",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-02",
+   "summary": "Cypriot firms account for 91 per cent of resort’s procurement City of Dreams Mediterranean spent more than €90 million with Cypriot businesses in 2025, accounting for 91 per cent of its total procurement expenditure and…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": [
+    "city-of-dreams"
+   ]
+  },
+  {
+   "id": "021275afa36c",
+   "title": "Deutsche Bank backs Bank of Cyprus, Eurobank and Alpha Bank for strong returns",
+   "link": "https://cyprus-mail.com/2026/12/02/deutsche-bank-backs-bank-of-cyprus-eurobank-and-alpha-bank-for-strong-returns",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-02",
+   "summary": "The Bank of Cyprus is forecast to deliver an 11.5 per cent capital distribution yield in 2028, with its shareholder payout approaching 100 per cent of profits, according to an assessment by Deutsche Bank, which expects…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus",
+    "eurobank-hellenic"
+   ]
+  },
+  {
+   "id": "db27fd4d350e",
+   "title": "CySEC warns investment firms over capital and liquidity shortfalls",
+   "link": "https://cyprus-mail.com/2026/12/02/cysec-warns-investment-firms-over-capital-and-liquidity-shortfalls",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-02",
+   "summary": "The Cyprus Securities and Exchange Commission (CySEC) has warned investment firms to strengthen their monitoring of capital and liquidity, after identifying repeated failures to report financial shortfalls promptly and…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "5cd5f07cac3b",
    "title": "The 2030 electricity crisis: Can Article 34 and Dhekelia prevent blackouts?",
@@ -66,7 +189,7 @@ PARATIRITIRIO.signals = {
   },
   {
    "id": "7d3a89aa6740",
-   "title": "Europe has one savings market. Cyprus savers are stuck in a corner of it.",
+   "title": "PickTheBank:Europe has one savings market. Cyprus savers are stuck in a corner of it.",
    "link": "https://cyprus-mail.com/2026/11/30/europe-has-one-savings-market-cyprus-savers-are-stuck-in-a-corner-of-it",
    "source": "Cyprus Mail",
    "feed": "Cyprus Mail: banking and finance",
@@ -3383,12 +3506,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: property",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -3428,7 +3551,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 2
+   "count": 1
   }
  ]
 };
