@@ -1,7 +1,73 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-03T07:53Z",
+ "updated": "2026-12-04T15:05Z",
  "items": [
+  {
+   "id": "8563f6e13722",
+   "title": "How venture capital keeps AI a man’s world",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/04/how-venture-capital-keeps-ai-a-mans-world/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-04",
+   "summary": "Tech bros have colonised the AI landscape, both as investors and the startups they fund. The result, Judy Wajcman argues, is a world designed by and for men. Earlier this year audiences flocked to see You Can See…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "f9c151ac1f86",
+   "title": "Nathanaël Benjamin reappointed to the Financial Policy Committee",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/nathanael-benjamin-reappointed-to-the-financial-policy-committee",
+   "source": "Bank of England news",
+   "school": null,
+   "date": "2026-12-04",
+   "summary": "Nathanaël Benjamin has been reappointed to the Financial Policy Committee (FPC), by the Governor, after consultation with the Chancellor.",
+   "kind": "news",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "c26d0c655802",
+   "title": "Use of international carbon credits towards the EU’s strategic agenda",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/use-of-international-carbon-credits-towards-the-eus-strategic-agenda/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-03",
+   "summary": "This paper argues that a procurement framework for international carbon credits can support the EU's strategic interests while making Article 6 partnerships more resilient to fiscal and political pressures.",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "dd5a6c183133",
+   "title": "Aligning incentives and financial flows with positive outcomes for biodiversity",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/aligning-incentives-and-financial-flows-with-positive-outcomes-for-biodiversity/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-03",
+   "summary": "Drawing on evidence from across the UK, this report explores the incentives driving private investment in nature, assesses their alignment with national and regional biodiversity priorities, and examines their potential…",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "29760dbb9f38",
+   "title": "How elastic is the gilt market? Estimating the price-sensitivity of gilt market investors",
+   "link": "https://bankunderground.co.uk/2026/12/03/how-elastic-is-the-gilt-market-estimating-the-price-sensitivity-of-gilt-market-investors/",
+   "source": "Bank Underground (Bank of England staff blog)",
+   "school": null,
+   "date": "2026-12-03",
+   "summary": "Olga Turko and Andrew Preston The response of government bond yields to sales of a given quantity depends on investors’ sensitivity to price changes, also known as their price elasticity of demand. We find that investor…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "cfc7f074baa6",
    "title": "News about the Institute’s Director",
@@ -3036,7 +3102,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE International Development",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Carbon Brief",
@@ -3056,7 +3122,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Bank of England news",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "name": "UCL research (via OpenAlex)",
