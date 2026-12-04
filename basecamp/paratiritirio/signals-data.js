@@ -1,8 +1,83 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-03T07:42Z",
+ "updated": "2026-12-04T14:58Z",
  "items": [
+  {
+   "id": "5ca737c1601c",
+   "title": "Cyprus estate agents elect new board, seek stronger action against illegal activity",
+   "link": "https://cyprus-mail.com/2026/12/04/cyprus-estate-agents-elect-new-board-seek-stronger-action-against-illegal-activity",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-04",
+   "summary": "The Cyprus Real Estate Agents Association (Skek) has elected a new board for the 2026-2028 term, with Christos Nicolaou re-elected as president, following its annual general meeting in Limassol. The association released…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "4871a25f7604",
+   "title": "Cyprus hotels urged to modernise as industry faces new challenges",
+   "link": "https://cyprus-mail.com/2026/12/04/cyprus-hotels-urged-to-modernise-as-industry-faces-new-challenges",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-04",
+   "summary": "Eurobank on Friday released a statement reviewing a series of challenges facing Cyprus’ hotel industry, including rising operating costs, the need for greater investment and the importance of modernising management…",
+   "sectors": [
+    "tourism",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "eurobank-hellenic"
+   ]
+  },
+  {
+   "id": "24ff890aa86e",
+   "title": "Cyprus borrowers increasingly opt for fixed-rate mortgages",
+   "link": "https://cyprus-mail.com/2026/12/04/cyprus-borrowers-increasingly-opt-for-fixed-rate-mortgages",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-04",
+   "summary": "Cyprus deposit rates fall as borrowing costs rise in October Interest rates on household deposits in Cyprus fell in October 2026, while borrowing costs increased across all main loan categories, according to figures…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "2b268992fdda",
+   "title": "Cyprus stock trading reaches €208.49 million in first eleven months of 2026",
+   "link": "https://cyprus-mail.com/2026/12/04/cyprus-stock-trading-reaches-e208-49-million-in-first-eleven-months-of-2026",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-04",
+   "summary": "The Cyprus Stock Exchange (CSE) recorded €17.89 million in share transactions in November 2026, with CISCO Ltd retaining its leading position among market members, according to figures published by the exchange. The…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "f9ae46c5da2c",
+   "title": "Cyprus fintech Peanuds among six selected for Visa innovation programme",
+   "link": "https://cyprus-mail.com/2026/12/04/cyprus-fintech-peanuds-among-six-selected-for-visa-innovation-programme",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-04",
+   "summary": "Visa held its eighth annual Visa Innovation Program Europe (VIPE) Summit in Athens on Thursday, showcasing five new commercial partnerships and the acquisition of a programme alumnus, fintech startup Woli, by Greece’s…",
+   "sectors": [
+    "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "ba9559938d01",
    "title": "Latest Central Bank of Cyprus Survey reaffirms Ship Management as a pillar of the Cyprus Economy and a Driver of Sustained Growth",
@@ -19,6 +94,109 @@ PARATIRITIRIO.signals = {
    "entries": [
     "shipmanagement",
     "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "5bcd3ccf2718",
+   "title": "Cyprus property listings misstate construction status, survey finds",
+   "link": "https://cyprus-mail.com/2026/12/03/cyprus-property-listings-misstate-construction-status-survey-finds",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-03",
+   "summary": "On-site checks expose inaccuracies in Cyprus new-build listings More than one in four new-build properties checked in Cyprus had inaccurate construction status information on a major property portal, with some homes…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "76ead35af6ec",
+   "title": "Kombos voices concern over Turkish gas pipeline, Famagusta development",
+   "link": "https://cyprus-mail.com/2026/12/03/kombos-voices-concern-over-turkish-gas-pipeline-famagusta-development",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-03",
+   "summary": "Foreign Minister Constantinos Kombos on Thursday expressed worry over the current state of the Cyprus problem, highlighting plans for a natural gas pipeline to be built connecting the island to Turkey and political…",
+   "sectors": [
+    "energy"
+   ],
+   "districts": [
+    "famagusta"
+   ],
+   "entries": []
+  },
+  {
+   "id": "c3581726de70",
+   "title": "Cyprus Airways, Aegean and Wizz Air on the tricky business of keeping Cyprus connected",
+   "link": "https://cyprus-mail.com/2026/12/03/cyprus-airways-aegean-and-wizz-air-on-the-tricky-business-of-keeping-cyprus-connected",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-03",
+   "summary": "Airlines serving Cyprus are having to rethink their flight networks, contain rising operating costs and adjust their expansion plans, as geopolitical instability and higher fuel prices complicate the island’s efforts to…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "65ed103eae9a",
+   "title": "Five stars and a sea view? What Cyprus banks want from hoteliers",
+   "link": "https://cyprus-mail.com/2026/12/03/five-stars-and-a-sea-view-what-cyprus-banks-want-from-hoteliers",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-03",
+   "summary": "Cyprus hoteliers seeking financing for new developments, renovations and extensions must demonstrate their ability to generate sustainable cash flows, with banks placing greater emphasis on business performance…",
+   "sectors": [
+    "tourism",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "4ba257203aa0",
+   "title": "CDB announces early redemption of Tier 2 bonds",
+   "link": "https://cyprus-mail.com/2026/12/03/cdb-announces-early-redemption-of-tier-2-bonds",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-03",
+   "summary": "The Cyprus Development Bank Public Company Limited (CDB) will redeem all its Tier 2 bonds on December 23, 2026, exercising an early redemption option available under the terms of their issuance. The bank announced on…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "33dd5a095157",
+   "title": "CISCO named Cyprus’ best asset management company for fourth year",
+   "link": "https://cyprus-mail.com/2026/12/03/cisco-named-cyprus-best-asset-management-company-for-fourth-year",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-03",
+   "summary": "The Cyprus Investment and Securities Corporation (CISCO) has been named Best Asset Management Company in Cyprus 2026 at the Global Banking & Finance Awards, securing the distinction for the fourth consecutive year. The…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "20426cd2a6a1",
+   "title": "Cyprus-Saudi trade tops €1 billion as Eurobank looks beyond oil",
+   "link": "https://cyprus-mail.com/2026/12/03/cyprus-saudi-trade-tops-e1-billion-as-eurobank-looks-beyond-oil",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-03",
+   "summary": "Trade in goods between Cyprus and Saudi Arabia exceeded €1 billion in 2025, rising from approximately €100 million a year earlier, as the kingdom’s economic diversification programme opens up potential opportunities for…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "eurobank-hellenic"
    ]
   },
   {
@@ -3506,7 +3684,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: property",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "name": "Cyprus Mail: energy",
@@ -3516,12 +3694,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 19
+   "count": 20
   },
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 8
+   "count": 13
   },
   {
    "name": "Invest Cyprus",
@@ -3530,18 +3708,18 @@ PARATIRITIRIO.signals = {
   },
   {
    "name": "Financial Mirror: business",
-   "ok": true,
-   "count": 3
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Financial Mirror: property",
-   "ok": true,
-   "count": 7
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Financial Mirror: energy",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Cyprus Profile",
