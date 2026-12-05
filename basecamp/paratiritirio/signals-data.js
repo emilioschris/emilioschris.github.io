@@ -1,8 +1,36 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-04T14:58Z",
+ "updated": "2026-12-05T15:44Z",
  "items": [
+  {
+   "id": "3184094d9f19",
+   "title": "Cyprus agrotourism keeps growing despite ‘worst tourism crisis in decades’",
+   "link": "https://cyprus-mail.com/2026/12/05/cyprus-agrotourism-keeps-growing-despite-worst-tourism-crisis-in-decades",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-05",
+   "summary": "Christmas villages and Easter experiences target rural tourism growth Cyprus recorded a 29.5 per cent increase in agrotourism arrivals between 2023 and 2025, with further growth in the first half of 2026, as the…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "867d8bf35da2",
+   "title": "Cyprus fund managers face new reporting rules under CySEC changes",
+   "link": "https://cyprus-mail.com/2026/12/05/cyprus-fund-managers-face-new-reporting-rules-under-cysec-changes",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-05",
+   "summary": "Cyprus regulator tightens oversight of investment funds from January 2027 Cyprus investment fund managers will become responsible for checking and reporting whether funds under their management have raised the minimum…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "5ca737c1601c",
    "title": "Cyprus estate agents elect new board, seek stronger action against illegal activity",
@@ -3694,7 +3722,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 20
+   "count": 18
   },
   {
    "name": "Cyprus Mail: banking and finance",
@@ -3724,7 +3752,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "Cyprus Shipping News",
