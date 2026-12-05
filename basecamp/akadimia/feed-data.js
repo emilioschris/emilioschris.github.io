@@ -1,7 +1,20 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-04T15:05Z",
+ "updated": "2026-12-05T15:48Z",
  "items": [
+  {
+   "id": "03299413ad1f",
+   "title": "Practice Briefing: Investing in corporate sale-and-leasebacks (Part III) – asset management and renewal",
+   "link": "https://doi.org/10.1108/jpif-10-2026-0239",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-07",
+   "summary": "Journal of Property Investment and Finance · Thomas Wiegelmann",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "8563f6e13722",
    "title": "How venture capital keeps AI a man’s world",
@@ -26,6 +39,19 @@ window.AKADIMIA_FEED = {
    "kind": "news",
    "topics": [
     "finance-markets"
+   ]
+  },
+  {
+   "id": "ea07bb1f8329",
+   "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+   "link": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-04",
+   "summary": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
    ]
   },
   {
@@ -3127,7 +3153,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "Skidmore research (via OpenAlex)",
