@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-05T15:48Z",
+ "updated": "2026-12-06T15:49Z",
  "items": [
   {
    "id": "03299413ad1f",
@@ -3122,13 +3122,13 @@ window.AKADIMIA_FEED = {
   },
   {
    "name": "LSE Business Review",
-   "ok": true,
-   "count": 4
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "LSE International Development",
-   "ok": true,
-   "count": 2
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "name": "Carbon Brief",
