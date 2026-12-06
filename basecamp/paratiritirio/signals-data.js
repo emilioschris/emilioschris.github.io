@@ -1,8 +1,39 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-05T15:44Z",
+ "updated": "2026-12-06T15:45Z",
  "items": [
+  {
+   "id": "07356e5caa44",
+   "title": "Beyond residential: the growing investment case for A-class offices in Cyprus",
+   "link": "https://cyprus-mail.com/2026/12/06/beyond-residential-the-growing-investment-case-for-a-class-offices-in-cyprus",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-06",
+   "summary": "For years, Cyprus has been firmly associated with residential real estate investment. Apartments and houses have traditionally dominated the conversation among international buyers, while commercial property has played…",
+   "sectors": [
+    "real-estate",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "707fa03a8a3a",
+   "title": "Protaras Riviera says ‘welcome in every season’ with new winter guide",
+   "link": "https://cyprus-mail.com/2026/12/06/protaras-riviera-says-welcome-in-every-season-with-new-winter-guide",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-06",
+   "summary": "Protaras seeks to extend tourism season beyond summer months The Paralimni-Deryneia municipality is stepping up efforts to extend the tourism season and establish the Protaras Riviera as a year-round destination…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [
+    "famagusta"
+   ],
+   "entries": []
+  },
   {
    "id": "3184094d9f19",
    "title": "Cyprus agrotourism keeps growing despite ‘worst tourism crisis in decades’",
@@ -3722,12 +3753,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "Invest Cyprus",
@@ -3752,7 +3783,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Cyprus Shipping News",
