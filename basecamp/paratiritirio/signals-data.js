@@ -1,8 +1,55 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-06T15:45Z",
+ "updated": "2026-12-07T19:50Z",
  "items": [
+  {
+   "id": "abb59f2243a1",
+   "title": "Larnaca and Paphos airports stay busy as Cyprus air travel hits new heights",
+   "link": "https://cyprus-mail.com/2026/12/07/larnaca-and-paphos-airports-stay-busy-as-cyprus-air-travel-hits-new-heights",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-07",
+   "summary": "Cyprus aviation traffic climbs sixfold from 2020 levels Cyprus recorded almost 13.73 million air passengers in 2025, an increase of 11.9 per cent compared with the previous year, as the island continued to expand its…",
+   "sectors": [
+    "infrastructure"
+   ],
+   "districts": [
+    "larnaca",
+    "paphos"
+   ],
+   "entries": []
+  },
+  {
+   "id": "e86d3e418200",
+   "title": "Bank of Cyprus named ‘Bank of the Year in Cyprus’ by The Banker",
+   "link": "https://cyprus-mail.com/2026/12/07/bank-of-cyprus-named-bank-of-the-year-in-cyprus-by-the-banker",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-07",
+   "summary": "The Bank of Cyprus (BoC) has been named Bank of the Year in Cyprus at The Banker’s global Bank of the Year 2026 awards, recognising the lender’s continued financial and operational strength. The accolade from The…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "06620a458e11",
+   "title": "Over 2,000 Cyprus bank staff set to exit by end of 2026 as payouts hit €350,000",
+   "link": "https://cyprus-mail.com/2026/12/07/over-2000-cyprus-bank-staff-set-to-exit-by-end-of-2026-as-payouts-hit-e350000",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-07",
+   "summary": "More than 2,000 bank employees are estimated to have left Cyprus’ banking sector between 2022 and the end of 2026, most through voluntary retirement schemes, as lenders cut costs, merge operations and move more of their…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "07356e5caa44",
    "title": "Beyond residential: the growing investment case for A-class offices in Cyprus",
@@ -3743,12 +3790,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: property",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -3758,7 +3805,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Invest Cyprus",
@@ -3783,12 +3830,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 1
+   "count": 0
   }
  ]
 };
