@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-06T15:49Z",
+ "updated": "2026-12-07T19:56Z",
  "items": [
   {
    "id": "03299413ad1f",
@@ -12,6 +12,46 @@ window.AKADIMIA_FEED = {
    "summary": "Journal of Property Investment and Finance · Thomas Wiegelmann",
    "kind": "research",
    "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "863c49fd0519",
+   "title": "Building regulations are written for a climate that no longer exists",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/building-regulations-are-written-for-a-climate-that-no-longer-exists/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-07",
+   "summary": "Voluntary initiatives such as the Antalya Compact for Energy Efficient Buildings were among the few concrete outcomes of COP31 but the Compact does not set a target for resilience. Martina Podestà and Swenja Surminski…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "2de672f5ae85",
+   "title": "Why LSE hosted the ICRC and navy experts",
+   "link": "https://blogs.lse.ac.uk/internationaldevelopment/2026/12/07/why-lse-hosted-the-icrc-and-navy-experts/",
+   "source": "LSE International Development",
+   "school": "lse",
+   "date": "2026-12-07",
+   "summary": "Professor Stuart Gordon reflects on the Multistate Maritime Workshop series led by the International Committee of the Red Cross (ICRC) and why it was important for LSE’s Department of International Development to host…",
+   "kind": "blog",
+   "topics": [
+    "development-inequality"
+   ]
+  },
+  {
+   "id": "43b53b60b441",
+   "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+   "link": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-07",
+   "summary": "The Intergovernmental Panel on Climate Change (IPCC) has agreed on a partial budget for 2027, in what chair Prof Jim…",
+   "kind": "news",
+   "topics": [
+    "energy-climate",
     "finance-markets"
    ]
   },
@@ -352,7 +392,7 @@ window.AKADIMIA_FEED = {
    "source": "Grantham Research Institute: news",
    "school": "lse",
    "date": "2026-11-25",
-   "summary": "Forbes article argues that economic growth and the climate transition can work together. Aurelien Saussay is quouted in the piece.",
+   "summary": "This Forbes article argues that economic growth and the climate transition can work together. Aurelien Saussay is quoted in the piece.",
    "kind": "news",
    "topics": [
     "energy-climate",
@@ -3113,7 +3153,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "name": "Grantham Research Institute: publications",
@@ -3122,13 +3162,13 @@ window.AKADIMIA_FEED = {
   },
   {
    "name": "LSE Business Review",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 4
   },
   {
    "name": "LSE International Development",
-   "ok": false,
-   "error": "HTTP Error 403: Forbidden"
+   "ok": true,
+   "count": 3
   },
   {
    "name": "Carbon Brief",
@@ -3143,7 +3183,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Our World in Data",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "Bank of England news",
@@ -3152,13 +3192,28 @@ window.AKADIMIA_FEED = {
   },
   {
    "name": "UCL research (via OpenAlex)",
-   "ok": true,
-   "count": 29
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "Skidmore research (via OpenAlex)",
-   "ok": true,
-   "count": 6
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Michael Grubb",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Silvia Ferrini",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+   "name": "Rodrigo Schneider",
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   }
  ],
  "topics": [
