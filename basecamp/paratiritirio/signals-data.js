@@ -1,8 +1,71 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-07T19:50Z",
+ "updated": "2026-12-08T18:41Z",
  "items": [
+  {
+   "id": "6b6c7bbce665",
+   "title": "Limassol gives 5,143 new homes the green light as housing shortage persists",
+   "link": "https://cyprus-mail.com/2026/12/08/limassol-gives-5143-new-homes-the-green-light-as-housing-shortage-persists",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-08",
+   "summary": "Limassol recorded a 76 per cent increase in residential units approved for construction during the first eight months of 2026, while the value of authorised development projects rose by 42 per cent year-on-year…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "c5b7fc96b51f",
+   "title": "Cyprus hotels roll out Christmas and New Year packages",
+   "link": "https://cyprus-mail.com/2026/12/08/cyprus-hotels-roll-out-christmas-and-new-year-packages",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-08",
+   "summary": "Hotels in Cyprus are offering Christmas and New Year packages at mountain and coastal destinations, giving visitors the opportunity to spend the festive period away from home. The Cyprus Hotel Association (Pasyxe) said…",
+   "sectors": [
+    "tourism",
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "25f5ab79d98f",
+   "title": "Cyprus banks urged to preserve access to cash",
+   "link": "https://cyprus-mail.com/2026/12/08/cyprus-banks-urged-to-preserve-access-to-cash",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-08",
+   "summary": "Central Bank of Cyprus explores measures to maintain banking services in rural areas The Central Bank of Cyprus (CBC) is examining whether new policy measures or changes to legislation are needed to protect public…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "49e396be5edd",
+   "title": "Bank of Cyprus named best private bank in Cyprus for second consecutive year",
+   "link": "https://cyprus-mail.com/2026/12/08/bank-of-cyprus-named-best-private-bank-in-cyprus-for-second-consecutive-year",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-08",
+   "summary": "The Bank of Cyprus (BoC) has been named ‘Best Private Bank in Cyprus’ for 2027 by international magazine Global Finance for the second consecutive year, as part of the 12th annual World’s Best Private Bank Awards…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
   {
    "id": "abb59f2243a1",
    "title": "Larnaca and Paphos airports stay busy as Cyprus air travel hits new heights",
@@ -3805,7 +3868,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "name": "Invest Cyprus",
