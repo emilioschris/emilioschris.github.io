@@ -1,7 +1,47 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-07T19:56Z",
+ "updated": "2026-12-08T18:49Z",
  "items": [
+  {
+   "id": "2e680689256e",
+   "title": "Domestic and international climate risks to the UK: macroeconomic storylines to inform action",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/domestic-and-international-climate-risks-to-the-uk-macroeconomic-storylines-to-inform-action/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-08",
+   "summary": "This policy brief tests the integration of climate change into macroeconomic and fiscal analysis in the UK and explores how adaptation could reduce risks.",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "412ebee67f6f",
+   "title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+   "link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-08",
+   "summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "0fd828be876d",
+   "title": "Practice Briefing: Investing in corporate sale-and-leasebacks (Part I) – assessment and structuring",
+   "link": "https://doi.org/10.1108/jpif-10-2026-0237",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-08",
+   "summary": "Journal of Property Investment and Finance · Thomas Wiegelmann",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "03299413ad1f",
    "title": "Practice Briefing: Investing in corporate sale-and-leasebacks (Part III) – asset management and renewal",
@@ -3173,7 +3213,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Carbon Brief",
    "ok": true,
-   "count": 10
+   "count": 9
   },
   {
    "name": "Bank Underground (Bank of England staff blog)",
@@ -3192,28 +3232,13 @@ window.AKADIMIA_FEED = {
   },
   {
    "name": "UCL research (via OpenAlex)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 30
   },
   {
    "name": "Skidmore research (via OpenAlex)",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Michael Grubb",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Silvia Ferrini",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
-  },
-  {
-   "name": "Rodrigo Schneider",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 6
   }
  ],
  "topics": [
