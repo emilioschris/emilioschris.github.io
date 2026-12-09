@@ -1,7 +1,73 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-08T18:49Z",
+ "updated": "2026-12-09T21:25Z",
  "items": [
+  {
+   "id": "0d0ab88a28ed",
+   "title": "Chile’s forthcoming El Niño bill presents an opportunity to build more resilient fisheries",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/chiles-forthcoming-el-nino-bill-presents-an-opportunity-to-build-more-resilient-fisheries/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-09",
+   "summary": "How the bill being prepared in response to the current El Niño presents opportunities to strengthen the Chilean fisheries sector’s resilience.",
+   "kind": "news",
+   "topics": [
+    "food-agriculture"
+   ]
+  },
+  {
+   "id": "89c28844ae16",
+   "title": "Advancing climate resilience through Malawi’s annual budget process",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/advancing-climate-resilience-through-malawis-annual-budget-process/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-09",
+   "summary": "This BASIN insight brief examines where and why climate resilience is deprioritised across Malawi's national and local government budgeting processes, identifying opportunities for government decision-makers and…",
+   "kind": "research",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "aec6fb8a3134",
+   "title": "Unlocking public investment in climate resilience in Malawi: an analysis of behavioural drivers and leverage points in national and district-level annual budgeting processes",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/unlocking-public-investment-in-climate-resilience-in-malawi/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-09",
+   "summary": "This BASIN report examines the behavioural barriers preventing Malawi from translating its climate policies into sustained investment in resilience-building and identifies opportunities for change through the annual…",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "0ce8157c7f76",
+   "title": "Seeking new fossil-fuel imports after Hormuz ‘like Stockholm syndrome’, says IEA’s Birol",
+   "link": "https://www.carbonbrief.org/seeking-new-fossil-fuel-imports-after-hormuz-like-stockholm-syndrome-says-ieas-birol",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-09",
+   "summary": "Fossil-fuel importing nations looking for new oil-and-gas supplies from volatile international markets in the wake of the Hormuz crisis “reminds…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "2f240f724089",
+   "title": "First meeting of the Systemic Resilience Council",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/first-meeting-of-the-systemic-resilience-council",
+   "source": "Bank of England news",
+   "school": null,
+   "date": "2026-12-09",
+   "summary": "The Systemic Resilience Council brings together authorities and industry leaders to strengthen the cyber and operational resilience of the UK financial system.",
+   "kind": "news",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "2e680689256e",
    "title": "Domestic and international climate risks to the UK: macroeconomic storylines to inform action",
@@ -39,6 +105,33 @@ window.AKADIMIA_FEED = {
    "summary": "Journal of Property Investment and Finance · Thomas Wiegelmann",
    "kind": "research",
    "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "fb0cbbc76298",
+   "title": "Is Bitcoin, or gold, the path to a better money?",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/is-bitcoin-or-gold-the-path-to-a-better-money/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-08",
+   "summary": "Ahead of a public event at LSE Lawrence H. White explains why Bitcoin has yet to become a commonly accepted medium of exchange. This autumn’s declines in the price of Bitcoin have been difficult for Bitcoin investors…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "90d97638ccbe",
+   "title": "Saudi Arabia’s next AI frontier will be turning investment into impact",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/08/saudi-arabias-next-ai-frontier-will-be-turning-investment-into-impact/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-08",
+   "summary": "Saudi Arabia is a regional leader in artificial intelligence. Its government has invested heavily in AI systems throughout critical sectors including energy, health, financial services and, of course, the Hajj…",
+   "kind": "blog",
+   "topics": [
+    "energy-climate",
     "finance-markets"
    ]
   },
@@ -3203,7 +3296,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "LSE International Development",
@@ -3228,7 +3321,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Bank of England news",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "UCL research (via OpenAlex)",
