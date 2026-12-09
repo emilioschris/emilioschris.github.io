@@ -1,8 +1,96 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-08T18:41Z",
+ "updated": "2026-12-09T21:15Z",
  "items": [
+  {
+   "id": "f27992ca5ca0",
+   "title": "Foreign buyers snap up 4 out of 10 properties in Cyprus",
+   "link": "https://cyprus-mail.com/2026/12/09/foreign-buyers-snap-up-4-out-of-10-properties-in-cyprus",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-09",
+   "summary": "Cyprus property sales reach highest level since 2007 Cyprus recorded 18,669 contracts of sale in the first 11 months of 2026, surpassing the total for the whole of 2025 and putting the property market on course for its…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": [
+    "paphos-foreign-buyers"
+   ]
+  },
+  {
+   "id": "276fbace72b4",
+   "title": "CDB sets date for Tier 2 bond redemption",
+   "link": "https://cyprus-mail.com/2026/12/09/cdb-sets-date-for-tier-2-bond-redemption",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-09",
+   "summary": "The Cyprus Development Bank (CDB) will redeem all its outstanding Tier 2 bonds on December 23, 2026, paying investors their nominal value of €1,000 per bond together with the interest due, the bank announced on…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "7f0e072e02a2",
+   "title": "Alpha Bank Cyprus appoints two new board members",
+   "link": "https://cyprus-mail.com/2026/12/09/alpha-bank-cyprus-appoints-two-new-board-members",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-09",
+   "summary": "Alpha Bank Cyprus has appointed Antonis Achilleoudis and Stavros Pantzaris to its board of directors, strengthening its leadership with expertise in investment banking, capital markets, corporate finance and corporate…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "ebbbb9b66841",
+   "title": "USA: Agreements between University of Cyprus & CUT with Columbia University – Government Collaboration with OpenAI for Artificial Intelligence in Schools",
+   "link": "https://www.investcyprus.org.cy/usa-agreements-between-university-of-cyprus-amp-cut-with-columbia-university-government-collaboration-with-openai-for-artificial-intelligence-in-schools/",
+   "source": "Invest Cyprus",
+   "feed": "Invest Cyprus",
+   "date": "2026-12-09",
+   "summary": "",
+   "sectors": [
+    "tech",
+    "education"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "6bd2d961c6d9",
+   "title": "Christodoulides tells the Financial Times: Cyprus is evolving into a regional technology and investment hub – His messages to the Americans",
+   "link": "https://www.investcyprus.org.cy/christodoulides-tells-the-financial-times-cyprus-is-evolving-into-a-regional-technology-and-investment-hub-his-messages-to-the-americans/",
+   "source": "Invest Cyprus",
+   "feed": "Invest Cyprus",
+   "date": "2026-12-09",
+   "summary": "",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "442c5c7f2aa3",
+   "title": "Shaping the Future of Maritime Leadership: An Exclusive Interview with Tobias Kreppel, President of YoungShip Cyprus",
+   "link": "https://cyprusshippingnews.com/2026/12/09/shaping-the-future-of-maritime-leadership-an-exclusive-interview-with-tobias-kreppel-president-of-youngship-cyprus/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-09",
+   "summary": "As the global shipping industry navigates an era of rapid digitalisation, regulatory transformation, and generational shift,the voices of young maritime […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "6b6c7bbce665",
    "title": "Limassol gives 5,143 new homes the green light as housing shortage persists",
@@ -314,7 +402,7 @@ PARATIRITIRIO.signals = {
    "title": "Five stars and a sea view? What Cyprus banks want from hoteliers",
    "link": "https://cyprus-mail.com/2026/12/03/five-stars-and-a-sea-view-what-cyprus-banks-want-from-hoteliers",
    "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
+   "feed": "Cyprus Mail: tourism",
    "date": "2026-12-03",
    "summary": "Cyprus hoteliers seeking financing for new developments, renovations and extensions must demonstrate their ability to generate sustainable cash flows, with banks placing greater emphasis on business performance…",
    "sectors": [
@@ -3853,12 +3941,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: property",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -3868,12 +3956,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 13
+   "count": 11
   },
   {
    "name": "Invest Cyprus",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "Financial Mirror: business",
@@ -3898,7 +3986,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 0
+   "count": 1
   }
  ]
 };
