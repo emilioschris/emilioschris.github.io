@@ -1,8 +1,145 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-09T21:15Z",
+ "updated": "2026-12-10T22:59Z",
  "items": [
+  {
+   "id": "0a7347d67121",
+   "title": "Paphos woos Greek event planners in bid for year-round business tourism",
+   "link": "https://cyprus-mail.com/2026/12/10/paphos-woos-greek-event-planners-in-bid-for-year-round-business-tourism",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-10",
+   "summary": "Paphos aims to boost tourism with push for conference and incentive travel The Paphos regional tourism board (Etap Paphos), in cooperation with Aegean Airlines, hosted 11 Greek professionals involved in organising…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [
+    "paphos"
+   ],
+   "entries": []
+  },
+  {
+   "id": "253963c3a4ec",
+   "title": "EU reaches agreement on digital euro and protecting cash ahead of Cyprus pilot",
+   "link": "https://cyprus-mail.com/2026/12/10/eu-reaches-agreement-on-digital-euro-and-protecting-cash-ahead-of-cyprus-pilot",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-10",
+   "summary": "‘Digital euro will complement, not replace cash,’ commission says The European Union has reached a political agreement on the creation of a legal framework for the digital euro and new rules protecting the use of…",
+   "sectors": [
+    "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "727ad8285be1",
+   "title": "Cyprus banks engage students, discuss lending and cybersecurity with finance minister",
+   "link": "https://cyprus-mail.com/2026/12/10/cyprus-banks-engage-students-discuss-lending-and-cybersecurity-with-finance-minister",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-10",
+   "summary": "The Association of Cyprus Banks (ACB) has discussed financing for businesses, interest rates, cybersecurity and access to banking services with Finance Minister Makis Keravnos, while separately welcoming final-year…",
+   "sectors": [
+    "education",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "bacb9ca53d1c",
+   "title": "Bank of Cyprus cards unlock cheaper Emirates flights",
+   "link": "https://cyprus-mail.com/2026/12/10/bank-of-cyprus-cards-unlock-cheaper-emirates-flights",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-10",
+   "summary": "With the message ‘You Already Have a Reason to Travel!’, the Bank of Cyprus’ (BoC) new campaign, in collaboration with Emirates, offers its cardholders the opportunity to turn their next travel plans into reality…",
+   "sectors": [
+    "tourism",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "2c7747bff16a",
+   "title": "CySEC urges financial firms to prepare for new EU anti-money laundering rules",
+   "link": "https://cyprus-mail.com/2026/12/10/cysec-urges-financial-firms-to-prepare-for-new-eu-anti-money-laundering-rules",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-10",
+   "summary": "Cyprus investment firms and financial service providers have been urged to prepare for new European anti-money laundering guidelines, after the Cyprus Securities and Exchange Commission (CySEC) announced this week that…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "1e2830158fff",
+   "title": "Digital euro moves closer to reality as Cyprus prepares for 2027 pilot",
+   "link": "https://cyprus-mail.com/2026/12/10/digital-euro-moves-closer-to-reality-as-cyprus-prepares-for-2027-pilot",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-10",
+   "summary": "Digital euro advances, but launch date remains uncertain The European Central Bank (ECB) has moved a step closer to introducing a digital euro, completing key technical preparations and advancing the legislative…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "1b6a3eff33f3",
+   "title": "Cyprus banks flush with cash compared to EU as saver returns stay bottom",
+   "link": "https://cyprus-mail.com/2026/12/10/cyprus-banks-flush-with-cash-compared-to-eu-as-saver-returns-stay-bottom",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-10",
+   "summary": "Cyprus recorded higher borrowing costs across most major loan categories in October 2026, while deposit rates remained among the lowest in the euro area, according to figures published by the European Central Bank (ECB)…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "c6f6eed80434",
+   "title": "Beyond the Screen: Exploring the Future of Technology, Human Potential and Enterprise at DOERS Summit Dubai",
+   "link": "https://cyprusprofile.com/news/beyond-the-screen-exploring-the-future-of-technology-human-potential-and-enterprise-at-doers-summit-dubai",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-12-10",
+   "summary": "These were among the questions explored by Elias Neocleous, our Managing Partner, during a fireside chat with Roman Axelrod, Founder and Managing Partner of XPANCEO, at DOERS Summit Dubai 2026. Held on 25–26 November at…",
+   "sectors": [
+    "film",
+    "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "124faa2f1265",
+   "title": "Cyprus Shipping Deputy Ministry advances full digital transformation with CYSh1P Platform",
+   "link": "https://cyprusshippingnews.com/2026/12/10/cyprus-shipping-deputy-ministry-advances-full-digital-transformation-with-cysh1p-platform/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-10",
+   "summary": "The Shipping Deputy Ministry of Cyprus is moving firmly towards full digital transformation, upgrading its services for the global maritime […]",
+   "sectors": [
+    "tech",
+    "shipping"
+   ],
+   "districts": [],
+   "entries": [
+    "shipmanagement"
+   ]
+  },
   {
    "id": "f27992ca5ca0",
    "title": "Foreign buyers snap up 4 out of 10 properties in Cyprus",
@@ -87,6 +224,20 @@ PARATIRITIRIO.signals = {
    "summary": "As the global shipping industry navigates an era of rapid digitalisation, regulatory transformation, and generational shift,the voices of young maritime […]",
    "sectors": [
     "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "e250511ef1a7",
+   "title": "Investing in Talent, Shaping the Future: Elias Neocleous & Co LLC Announces Seven Lawyer Promotions",
+   "link": "https://cyprusprofile.com/news/investing-in-talent-shaping-the-future-elias-neocleous-co-llc-announces-seven-lawyer-promotions",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-12-09",
+   "summary": "Marina Joud has been appointed Partner; Xenia Kalogirou and Louiza Petrou have been promoted to Counsel; and Adonis Zachariou, Miltiadis Vasileiou, Demetris Gregoriou and Angelos Antonellos have advanced to Senior…",
+   "sectors": [
+    "real-estate"
    ],
    "districts": [],
    "entries": []
@@ -281,7 +432,7 @@ PARATIRITIRIO.signals = {
    "title": "Cyprus hotels urged to modernise as industry faces new challenges",
    "link": "https://cyprus-mail.com/2026/12/04/cyprus-hotels-urged-to-modernise-as-industry-faces-new-challenges",
    "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
+   "feed": "Cyprus Mail: tourism",
    "date": "2026-12-04",
    "summary": "Eurobank on Friday released a statement reviewing a series of challenges facing Cyprus’ hotel industry, including rising operating costs, the need for greater investment and the importance of modernising management…",
    "sectors": [
@@ -331,6 +482,20 @@ PARATIRITIRIO.signals = {
    "summary": "Visa held its eighth annual Visa Innovation Program Europe (VIPE) Summit in Athens on Thursday, showcasing five new commercial partnerships and the acquisition of a programme alumnus, fintech startup Woli, by Greece’s…",
    "sectors": [
     "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "a56bd52d1c36",
+   "title": "Andrea Kallis Parparinou to moderate Judicial Review Panel at Cyprus Forum on Competition Policy 2026",
+   "link": "https://cyprusprofile.com/news/andrea-kallis-parparinou-to-moderate-judicial-review-panel-at-cyprus-forum-on-competition-policy-2026",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-12-04",
+   "summary": "This year’s Forum will focus on the role of economic analysis in competition law, bringing together distinguished members of the judiciary, legal practitioners, economists, regulators and academics from Cyprus and…",
+   "sectors": [
+    "finance"
    ],
    "districts": [],
    "entries": []
@@ -454,6 +619,24 @@ PARATIRITIRIO.signals = {
    "districts": [],
    "entries": [
     "eurobank-hellenic"
+   ]
+  },
+  {
+   "id": "e21c9f40982e",
+   "title": "Meeting Future Legal Talent at the University of Nicosia Law Job Fair",
+   "link": "https://cyprusprofile.com/news/meeting-future-legal-talent-at-the-university-of-nicosia-law-job-fair",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-12-03",
+   "summary": "The fair is part of a series of sector-focused job fairs run by the UNIC Career Success Centre, which bring employers together with students, final-year students, recent graduates and emerging professionals. Organising…",
+   "sectors": [
+    "education"
+   ],
+   "districts": [
+    "nicosia"
+   ],
+   "entries": [
+    "unic"
    ]
   },
   {
@@ -3956,7 +4139,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Invest Cyprus",
@@ -3981,12 +4164,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 1
+   "count": 4
   },
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 1
+   "count": 2
   }
  ]
 };
