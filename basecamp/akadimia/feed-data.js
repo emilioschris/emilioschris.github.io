@@ -1,7 +1,34 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-09T21:25Z",
+ "updated": "2026-12-10T23:10Z",
  "items": [
+  {
+   "id": "bfb8eb0edb75",
+   "title": "El Niño could be catastrophic for farmers and lower-income countries but there is still time to act",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/el-nino-could-be-catastrophic-for-farmers-and-lower-income-countries-but-there-is-still-time-to-act/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-10",
+   "summary": "Grantham Institute Director Elizabeth Robinson responds to Met Office forecasting that 2027 'virtually certain' to be world's hottest on record.",
+   "kind": "news",
+   "topics": [
+    "food-agriculture"
+   ]
+  },
+  {
+   "id": "b9cc89b502e2",
+   "title": "UN land report: Five key takeaways for climate, food, nature and people",
+   "link": "https://www.carbonbrief.org/un-land-report-five-key-takeaways-for-climate-food-nature-and-people",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-10",
+   "summary": "Land degradation and desertification pose a “grave and immediate threat” to people and nature, according to a new UN report.…",
+   "kind": "news",
+   "topics": [
+    "energy-climate",
+    "food-agriculture"
+   ]
+  },
   {
    "id": "0d0ab88a28ed",
    "title": "Chile’s forthcoming El Niño bill presents an opportunity to build more resilient fisheries",
@@ -938,7 +965,7 @@ window.AKADIMIA_FEED = {
    "source": "Grantham Research Institute: publications",
    "school": "lse",
    "date": "2026-11-16",
-   "summary": "External link to publication﻿ Publisher World Resources Institute Authors Roberto Arana Fierros, Jesse Worker, Alina Averchekova*, Camilo Cornejo*, Florencia Lacapmesure...",
+   "summary": "This paper discusses the first comparative assessment of three of the longest-established climate councils in Latin America, in Chile, Guatemala and Mexico.",
    "kind": "research",
    "topics": [
     "energy-climate"
@@ -3286,12 +3313,12 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "name": "Grantham Research Institute: publications",
    "ok": true,
-   "count": 9
+   "count": 8
   },
   {
    "name": "LSE Business Review",
@@ -3326,7 +3353,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "name": "Skidmore research (via OpenAlex)",
