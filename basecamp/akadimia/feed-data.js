@@ -1,7 +1,20 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-10T23:10Z",
+ "updated": "2026-12-11T23:45Z",
  "items": [
+  {
+   "id": "8393971bc461",
+   "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
+   "link": "https://www.carbonbrief.org/petroleum-mafia-what-drove-panamas-contrary-positions-at-cop31-and-shipping-talks",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-11",
+   "summary": "Panamanian environment minister Juan Carlos Navarro earned international praise for calling out the “petroleum mafia” at the COP31 climate summit. …",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
   {
    "id": "bfb8eb0edb75",
    "title": "El Niño could be catastrophic for farmers and lower-income countries but there is still time to act",
@@ -406,6 +419,19 @@ window.AKADIMIA_FEED = {
    "school": "ucl",
    "date": "2026-12-01",
    "summary": "Financial Innovation · Gabriel Borrageiro",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "97f626fcecec",
+   "title": "Perry Gauci. The London Private Banker: A Social History, 1660–1825",
+   "link": "https://doi.org/10.1093/ahr/rhag456",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-01",
+   "summary": "The American Historical Review · Julian Hoppit",
    "kind": "research",
    "topics": [
     "finance-markets"
