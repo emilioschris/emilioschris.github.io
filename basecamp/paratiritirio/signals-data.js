@@ -1,8 +1,151 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-10T22:59Z",
+ "updated": "2026-12-11T23:41Z",
  "items": [
+  {
+   "id": "ebcc8b015f20",
+   "title": "Floating battery powers tanker off Limassol in €11.3m European shipping project",
+   "link": "https://cyprus-mail.com/2026/12/11/floating-battery-powers-tanker-off-limassol-in-e11-3m-european-shipping-project",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-11",
+   "summary": "A floating battery system has successfully supplied electricity to a chemical tanker anchored off Limassol, in a first offshore trial of European technology that could allow ships to switch off their auxiliary engines…",
+   "sectors": [
+    "tech",
+    "shipping",
+    "energy"
+   ],
+   "districts": [
+    "limassol",
+    "offshore"
+   ],
+   "entries": []
+  },
+  {
+   "id": "6330ec9e647d",
+   "title": "Wellington cuts Bank of Cyprus stake to 4.99 per cent",
+   "link": "https://cyprus-mail.com/2026/12/11/wellington-cuts-bank-of-cyprus-stake-to-4-99-per-cent",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "Wellington Management Group LLP has reduced its shareholding in the Bank of Cyprus to 4.99 per cent, falling below the five per cent disclosure threshold, according to a notification received by the bank on Friday. The…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "b7a4291e3679",
+   "title": "CBC puts AI, staff development and reform at heart of new strategy",
+   "link": "https://cyprus-mail.com/2026/12/11/cbc-puts-ai-staff-development-and-reform-at-heart-of-new-strategy",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "CBC governor sets out vision for a more flexible and resilient CBC The Central Bank of Cyprus (CBC) has approved a new three-year strategy focused on technology, staff development and organisational reform, as it seeks…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "a453bc6833eb",
+   "title": "Cyprus banks meet with Keve, urged to improve communication with local businesses",
+   "link": "https://cyprus-mail.com/2026/12/11/cyprus-banks-meet-with-keve-urged-to-improve-communication-with-local-businesses",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "Cyprus Chamber of Commerce seeks closer cooperation between banks and businesses The Cyprus Chamber of Commerce and Industry (Keve) brought together business representatives, banks and regulatory stakeholders on Friday…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "4d107d8498e1",
+   "title": "Cyprus regulator seeks tighter safeguards over investment research payments",
+   "link": "https://cyprus-mail.com/2026/12/11/cyprus-regulator-seeks-tighter-safeguards-over-investment-research-payments",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "CySEC moves to align investment rules with updated EU requirements The Cyprus Securities and Exchange Commission (CySEC) has proposed new rules governing how investment firms pay for external research, calculate…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "85d1913543f0",
+   "title": "Cyprus Stock Exchange suspends trading in CDB bonds ahead of redemption",
+   "link": "https://cyprus-mail.com/2026/12/11/cyprus-stock-exchange-suspends-trading-in-cdb-bonds-ahead-of-redemption",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "The Cyprus Stock Exchange (CSE) will suspend trading in the Cyprus Development Bank Public Company Ltd’s outstanding bonds from December 17, 2026, ahead of their planned redemption on December 23. The suspension applies…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "285d0ecf4441",
+   "title": "Central Bank of Cyprus backs digital euro deal while stressing role of cash",
+   "link": "https://cyprus-mail.com/2026/12/11/central-bank-of-cyprus-backs-digital-euro-deal-while-stressing-role-of-cash",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "The Central Bank of Cyprus (CBC) has welcomed an agreement reached by the European Council and European Parliament, establishing the legislative framework for the digital euro, with Cyprus set to take part in a pilot…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "c7f4f2b5b345",
+   "title": "EU seeks to improve financial literacy through new online repository",
+   "link": "https://cyprus-mail.com/2026/12/11/eu-seeks-to-improve-financial-literacy-through-new-online-repository",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-11",
+   "summary": "European financial supervisory authorities have launched a new online repository bringing together 354 financial education initiatives from 29 EU and European Economic Area countries, offering Cyprus and other member…",
+   "sectors": [
+    "education",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "ba8e44d00d86",
+   "title": "CSC Blood Donations: Over 30 years of social contribution, with more than 3,500 blood units donated to the Cyprus Blood Bank",
+   "link": "https://cyprusshippingnews.com/2026/12/11/csc-blood-donations-over-30-years-of-social-contribution-with-more-than-3500-blood-units-donated-to-the-cyprus-blood-bank/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-11",
+   "summary": "The Cyprus Shipping Chamber held its second annual voluntary blood donation drive on 9 December 2026 in Limassol, continuing a […]",
+   "sectors": [
+    "shipping",
+    "finance"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
   {
    "id": "0a7347d67121",
    "title": "Paphos woos Greek event planners in bid for year-round business tourism",
@@ -4129,7 +4272,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -4139,7 +4282,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 10
+   "count": 14
   },
   {
    "name": "Invest Cyprus",
