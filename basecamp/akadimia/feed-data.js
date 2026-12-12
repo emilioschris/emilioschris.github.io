@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-11T23:45Z",
+ "updated": "2026-12-12T22:30Z",
  "items": [
   {
    "id": "8393971bc461",
@@ -435,6 +435,20 @@ window.AKADIMIA_FEED = {
    "kind": "research",
    "topics": [
     "finance-markets"
+   ]
+  },
+  {
+   "id": "c2bf8e470efe",
+   "title": "Economic evaluation of a cluster randomised trial in urban Bangladesh: a parenting intervention using a national social safety-net programme for child development",
+   "link": "https://doi.org/10.1016/j.lansea.2026.100904",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-01",
+   "summary": "The Lancet Regional Health - Southeast Asia · Sheikh Jamal Hossain, Syed Moshfiqur Rahman, Tom Palmer et al.",
+   "kind": "research",
+   "topics": [
+    "food-agriculture",
+    "development-inequality"
    ]
   },
   {
@@ -3132,7 +3146,7 @@ window.AKADIMIA_FEED = {
     "source": "Michael Grubb",
     "school": "ucl",
     "date": "2026-05-25",
-    "summary": "Energy and climate management. · Yi Zhou, Jian Han, Yang Qu et al.",
+    "summary": "Energy and Climate Management · Yi Zhou, Jian Han, Yang Qu et al.",
     "kind": "research",
     "topics": [
      "energy-climate"
@@ -3145,7 +3159,7 @@ window.AKADIMIA_FEED = {
     "source": "Michael Grubb",
     "school": "ucl",
     "date": "2026-03-01",
-    "summary": "Energy and climate management. · Jian Han, Ying Zhou, Yang Qu et al.",
+    "summary": "Energy and Climate Management · Jian Han, Ying Zhou, Yang Qu et al.",
     "kind": "research",
     "topics": [
      "energy-climate"
@@ -3379,7 +3393,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "Skidmore research (via OpenAlex)",
