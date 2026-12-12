@@ -1,8 +1,39 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-11T23:41Z",
+ "updated": "2026-12-12T22:23Z",
  "items": [
+  {
+   "id": "4dae6d2c18fb",
+   "title": "Communal fees in Cyprus buildings: who has to pay, and what to do about arrears",
+   "link": "https://cyprus-mail.com/2026/12/12/communal-fees-in-cyprus-buildings-who-has-to-pay-and-what-to-do-about-arrears",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-12",
+   "summary": "By Marios Stylianou Unpaid communal fees are one of the most common problems in Cyprus apartment buildings. While some owners pay regularly, others fall months behind. The building then runs short of money for cleaning…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "0b20dead2106",
+   "title": "CBC seeks to future-proof its operations amid growing uncertainty",
+   "link": "https://cyprus-mail.com/2026/12/12/cbc-seeks-to-future-proof-its-operations-amid-growing-uncertainty",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-12",
+   "summary": "Central Bank of Cyprus wants closer ties with the public as it prepares for changing economic demands The Central Bank of Cyprus (CBC) plans to expand its use of artificial intelligence, modernise its technology…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
   {
    "id": "ebcc8b015f20",
    "title": "Floating battery powers tanker off Limassol in €11.3m European shipping project",
@@ -4282,7 +4313,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "name": "Invest Cyprus",
@@ -4307,7 +4338,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 4
+   "count": 3
   },
   {
    "name": "Cyprus Shipping News",
