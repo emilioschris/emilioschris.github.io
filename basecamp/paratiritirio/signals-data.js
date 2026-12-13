@@ -1,8 +1,40 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-12T22:23Z",
+ "updated": "2026-12-13T21:51Z",
  "items": [
+  {
+   "id": "9e4fbaa418ef",
+   "title": "CBC to resume sales of 2025 and 2026 Cyprus euro coins",
+   "link": "https://cyprus-mail.com/2026/12/13/cbc-to-resume-sales-of-2025-and-2026-cyprus-euro-coins",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-13",
+   "summary": "The Central Bank of Cyprus (CBC) will resume sales of Cyprus euro circulation coins minted in 2025 and 2026 on Monday, December 14, following a suspension caused by a technical issue. In an announcement, the central…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "44b235d358f8",
+   "title": "Moody’s upgrades Bank of Cyprus ratings to A2 and sets stable outlook",
+   "link": "https://cyprus-mail.com/2026/12/13/moodys-upgrades-bank-of-cyprus-ratings-to-a2-and-sets-stable-outlook",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-13",
+   "summary": "Moody’s Ratings has upgraded the Bank of Cyprus’ long-term deposit ratings to A2 from A3, citing further improvements in asset quality, strong capital and liquidity levels, and sustained profitability. The international…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
   {
    "id": "4dae6d2c18fb",
    "title": "Communal fees in Cyprus buildings: who has to pay, and what to do about arrears",
