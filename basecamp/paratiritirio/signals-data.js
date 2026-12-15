@@ -1,8 +1,81 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-13T21:51Z",
+ "updated": "2026-12-15T02:01Z",
  "items": [
+  {
+   "id": "6018a50bb6a9",
+   "title": "Is Airbnb still worth the hassle for Cyprus landlords?",
+   "link": "https://cyprus-mail.com/2026/12/14/is-airbnb-still-worth-the-hassle-for-cyprus-landlords",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-14",
+   "summary": "For Cyprus landlords weighing up whether to stick with Airbnb or hand the keys to a long-term tenant in 2027, the latest property figures have added an interesting twist to the debate. Holiday apartment rents are once…",
+   "sectors": [
+    "tourism",
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "05e1073c050c",
+   "title": "Eurobank completes €800m share issue ahead of CSE listing; Capital Group exceeds threshold",
+   "link": "https://cyprus-mail.com/2026/12/14/eurobank-completes-e800m-share-issue-ahead-of-cse-listing-investment-firm-crosses-threshold",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-14",
+   "summary": "Eurobank S.A. will list 166.7 million additional ordinary shares on the Cyprus Stock Exchange (CSE) on Tuesday, December 15, 2026, following a €800 million capital increase through a private placement approved by the…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "eurobank-hellenic"
+   ]
+  },
+  {
+   "id": "9a355c8eec9e",
+   "title": "Cypriot savers shortchanged as local banks pay far below eurozone deposit rates",
+   "link": "https://cyprus-mail.com/2026/12/14/cypriot-savers-shortchanged-as-local-banks-pay-far-below-eurozone-deposit-rates",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-14",
+   "summary": "Businesses in Cyprus hit with borrowing rates up to 7.43 per cent Cyprus banks continued to offer lower deposit interest rates than their eurozone counterparts in October 2026, while also charging less on average for…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "5b1581deff06",
+   "title": "Household money sent abroad hits Cyprus harder than any other EU economy",
+   "link": "https://cyprus-mail.com/2026/12/14/household-money-sent-abroad-hits-cyprus-harder-than-any-other-eu-economy",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-14",
+   "summary": "Cyprus recorded the European Union’s largest deficit in personal transfers relative to the size of its economy in 2025, as money sent abroad by households continued to exceed funds received from overseas, according to…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "0c3111d815ab",
+   "title": "Cyprus banks could be forced to refund scam victims within 15 working days",
+   "link": "https://cyprus-mail.com/2026/12/14/cyprus-banks-could-be-forced-to-refund-scam-victims-within-15-working-days",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-14",
+   "summary": "Cyprus consumers could gain stronger protection against banking fraud, greater transparency over transaction charges and new rights when dealing with payment providers under sweeping European Union reforms due to go…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "9e4fbaa418ef",
    "title": "CBC to resume sales of 2025 and 2026 Cyprus euro coins",
@@ -4340,12 +4413,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Invest Cyprus",
@@ -4370,12 +4443,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 2
+   "count": 1
   }
  ]
 };
