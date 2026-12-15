@@ -1,7 +1,73 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-13T21:58Z",
+ "updated": "2026-12-15T02:15Z",
  "items": [
+  {
+   "id": "a155f7538551",
+   "title": "Electricians, engineers and managers among jobs requiring more green skills, global study finds",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/electricians-engineers-and-managers-among-jobs-requiring-more-green-skills-global-study-finds/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-14",
+   "summary": "Climate Times article covers the launch of first edition of Global Trends in Green Jobs from the LSE Green Skills Lab.",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "1e88f8da6a8b",
+   "title": "Taking stock of two decades of climate target setting in China: insights from a new dataset and recommendations for a more coherent climate target framework",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/taking-stock-of-two-decades-of-climate-target-setting-in-china-insights-from-a-new-dataset-and-recommendations-for-a-more-coherent-climate-target-framework/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-14",
+   "summary": "This policy report provides an account and analysis of China’s climate targets and commitments.",
+   "kind": "research",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "4dd1599fc05b",
+   "title": "Europe is about to agree a digital currency – citizens will have almost no way to say no",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/europe-is-about-to-agree-a-digital-currency-citizens-will-have-almost-no-way-to-say-no/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-14",
+   "summary": "Once the digital euro is written into law, there will be very few ways to challenge it. That should concern us, argues Jorge Vila Lozano, whatever we think of the currency itself. A provisional deal gives Parliament no…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "bdafbcf6957f",
+   "title": "Emerging economies are hedging against trade fragmentation",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/14/emerging-economies-are-hedging-against-trade-fragmentation/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-14",
+   "summary": "Few emerging economies are retaliating against Donald Trump’s tariffs. Most are hedging through leverage, diversification and regional integration. As a fractious G20 meets in Miami, Elitsa Garnizova, Aamer Uddin and…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets",
+    "development-inequality"
+   ]
+  },
+  {
+   "id": "92df570cc353",
+   "title": "Analysis: How a surprise downturn in ‘coal-to-chemicals’ helped cut China’s CO2",
+   "link": "https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-14",
+   "summary": "When the fall in China’s carbon dioxide (CO2) emissions accelerated in the third quarter of 2026, the most surprising factor…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
   {
    "id": "8393971bc461",
    "title": "‘Petroleum mafia’: What drove Panama’s contrary positions at COP31 and shipping talks?",
@@ -3363,7 +3429,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "name": "LSE International Development",
@@ -3383,7 +3449,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Our World in Data",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Bank of England news",
