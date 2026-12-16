@@ -1,7 +1,33 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-15T02:15Z",
+ "updated": "2026-12-16T02:29Z",
  "items": [
+  {
+   "id": "c1221773ed7f",
+   "title": "Nature-risk reporting has a data problem – can AI solve it?",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/15/nature-risk-reporting-has-a-data-problem-can-ai-solve-it/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-15",
+   "summary": "Companies and investors are increasingly expected to report on their exposure to nature risks. But the data to do so rarely fit together. Drawing on interviews with companies, investors, standard-setters and data…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "231f2da79322",
+   "title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+   "link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-15",
+   "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
   {
    "id": "a155f7538551",
    "title": "Electricians, engineers and managers among jobs requiring more green skills, global study finds",
@@ -66,6 +92,19 @@ window.AKADIMIA_FEED = {
    "kind": "news",
    "topics": [
     "energy-climate"
+   ]
+  },
+  {
+   "id": "3982a480766d",
+   "title": "No tick-size too small: a general method for modelling small-tick limit order books",
+   "link": "https://doi.org/10.1080/14697688.2026.2763432",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-14",
+   "summary": "Quantitative Finance · Konark Jain, Muzy J.F., Jonathan Kochems et al.",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
    ]
   },
   {
@@ -3429,7 +3468,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "LSE International Development",
@@ -3439,7 +3478,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Carbon Brief",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "Bank Underground (Bank of England staff blog)",
@@ -3464,7 +3503,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Skidmore research (via OpenAlex)",
    "ok": true,
-   "count": 6
+   "count": 2
   }
  ],
  "topics": [
