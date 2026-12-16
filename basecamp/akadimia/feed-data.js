@@ -1,7 +1,34 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-16T02:29Z",
+ "updated": "2026-12-16T17:25Z",
  "items": [
+  {
+   "id": "5c32df1651de",
+   "title": "How a mock legal judgment tests climate accountability for financial institutions",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/how-a-mock-legal-judgment-tests-climate-accountability-for-financial-institutions/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-16",
+   "summary": "An examination of an innovative legal exercise in which three senior barristers have considered a scenario in which a court of England and Wales upholds a legal challenge against fossil fuel financing in the Amazon.",
+   "kind": "news",
+   "topics": [
+    "energy-climate",
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "9f890dac1af9",
+   "title": "Net versus gross: cap design in emissions trading systems with carbon dioxide removal",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/net-versus-gross-cap-design-in-emissions-trading-systems-with-carbon-dioxide-removal/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-16",
+   "summary": "In this paper, the authors examine the optimal emissions cap in an emissions trading system that incorporates carbon dioxide removal.",
+   "kind": "research",
+   "topics": [
+    "energy-climate"
+   ]
+  },
   {
    "id": "c1221773ed7f",
    "title": "Nature-risk reporting has a data problem – can AI solve it?",
@@ -24,6 +51,32 @@ window.AKADIMIA_FEED = {
    "date": "2026-12-15",
    "summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.…",
    "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "546b1194ca2b",
+   "title": "Machine Learning Analysis of the Differential Pricing of Corporate ESG Performance in Bond Credit Spreads and Stock Returns",
+   "link": "https://doi.org/10.54254/2755-2721/2026.39993",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-15",
+   "summary": "Applied and Computational Engineering · Xinyi Zhang",
+   "kind": "research",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "b501ef6d4bb9",
+   "title": "Supporting and standardizing climate services in Europe and beyond: Climateurope2 final consortium synthesis report.",
+   "link": "https://doi.org/10.5281/zenodo.25236346",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-15",
+   "summary": "Zenodo (CERN European Organization for Nuclear Research) · Asuncion St.Clair, Eelco Kruizinga, Paula Checchia et al.",
+   "kind": "research",
    "topics": [
     "energy-climate"
    ]
