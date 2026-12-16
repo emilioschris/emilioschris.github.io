@@ -1,8 +1,100 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-15T02:01Z",
+ "updated": "2026-12-16T02:26Z",
  "items": [
+  {
+   "id": "366298133578",
+   "title": "Regent and Majestic: the growing demand for business centres in Paphos",
+   "link": "https://cyprus-mail.com/2026/12/15/regent-and-majestic-the-growing-demand-for-business-centres-in-paphos",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-15",
+   "summary": "For decades, Paphos has been known primarily as a holiday destination and a popular place to retire. Today, the city is attracting a different audience: entrepreneurs, international businesses, young professionals and…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [
+    "paphos"
+   ],
+   "entries": []
+  },
+  {
+   "id": "71ac4b9d3bf9",
+   "title": "How Limassol became the biggest mover in Cyprus’ property market",
+   "link": "https://cyprus-mail.com/2026/12/15/how-limassol-became-the-biggest-mover-in-cyprus-property-market",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-15",
+   "summary": "Apartments overtake houses in price per square metre for first time since 2022 Residential property prices in Cyprus followed a generally upward trend between 2015 and 2025, with Limassol recording the largest increase…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "c74ebff6429b",
+   "title": "AI cannot replace human judgement in Cyprus’ property market, council says",
+   "link": "https://cyprus-mail.com/2026/12/15/ai-cannot-replace-human-judgement-in-cyprus-property-market-council-says",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-15",
+   "summary": "Artificial intelligence (AI) can improve the way Cyprus’ property market operates, but human judgement and trust remain central to real estate transactions, according to Cyprus Real Estate Agents Registration Council…",
+   "sectors": [
+    "tech",
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "8eff735fe7a2",
+   "title": "What Cyprus can learn from Europe’s rental housing experiment",
+   "link": "https://cyprus-mail.com/2026/12/15/what-cyprus-can-learn-from-europes-rental-housing-experiment",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-15",
+   "summary": "As Cyprus and Greece develop their own frameworks to encourage long-term rental housing, they have a significant advantage: the ability to draw on years of European experience. Across Europe, professionally managed…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "338637c38b29",
+   "title": "AI use more than doubles among Cyprus businesses in one year",
+   "link": "https://cyprus-mail.com/2026/12/15/ai-use-more-than-doubles-among-cyprus-businesses-in-one-year",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-15",
+   "summary": "One in five Cypriot businesses now uses artificial intelligence The proportion of businesses in Cyprus using artificial intelligence (AI) more than doubled in 2026, reaching 20.2 per cent, although the island remained…",
+   "sectors": [
+    "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "c8245d0e326f",
+   "title": "CSE adjusts weighting of Eurobank and Bank of Cyprus shares in key indices",
+   "link": "https://cyprus-mail.com/2026/12/15/cse-adjusts-weighting-of-eurobank-and-bank-of-cyprus-shares-in-key-indices",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-15",
+   "summary": "The Cyprus Stock Exchange (CSE) will adjust the weighting of Eurobank S.A. and Bank of Cyprus Holdings in three of its main stock market indices from December 21, 2026, following their respective weightings exceeding…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus",
+    "eurobank-hellenic"
+   ]
+  },
   {
    "id": "6018a50bb6a9",
    "title": "Is Airbnb still worth the hassle for Cyprus landlords?",
@@ -4403,7 +4495,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: property",
    "ok": true,
-   "count": 15
+   "count": 17
   },
   {
    "name": "Cyprus Mail: energy",
@@ -4413,7 +4505,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "name": "Cyprus Mail: banking and finance",
@@ -4448,7 +4540,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 1
+   "count": 0
   }
  ]
 };
