@@ -1,8 +1,96 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-16T02:26Z",
+ "updated": "2026-12-16T17:22Z",
  "items": [
+  {
+   "id": "185a869e530b",
+   "title": "Cyprus must reform its electricity market to lower prices",
+   "link": "https://cyprus-mail.com/2026/12/16/cyprus-must-reform-its-electricity-market-to-lower-prices",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-16",
+   "summary": "Cyprus has opened its electricity market to competition, but consumers have yet to see meaningful benefits. Its structural limitations call for a market model that creates genuine competition, supports investment and…",
+   "sectors": [
+    "energy",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "f8cb620ac934",
+   "title": "Cyprus maintains additional capital requirement for banks at same level",
+   "link": "https://cyprus-mail.com/2026/12/16/cyprus-maintains-additional-capital-requirement-for-banks",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-16",
+   "summary": "The Central Bank of Cyprus (CBC) has maintained the countercyclical capital buffer (CCyB) rate at 1.5 per cent, keeping in place an additional capital requirement intended to strengthen banks against potential financial…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "3c2db160a2d9",
+   "title": "Cyprus regulator blacklists five unlicensed investment and crypto websites",
+   "link": "https://cyprus-mail.com/2026/12/16/cyprus-regulator-blacklists-five-unlicensed-investment-and-crypto-websites",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-16",
+   "summary": "The Cyprus Securities and Exchange Commission (CySEC) has warned investors against dealing with five websites that are not operated by firms authorised to provide investment or crypto-asset services. In an announcement…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "90de1cc06712",
+   "title": "Cyprus Stock Exchange approves €50m government treasury bills",
+   "link": "https://cyprus-mail.com/2026/12/16/cyprus-stock-exchange-approves-e50m-government-treasury-bills",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-16",
+   "summary": "The Cyprus Stock Exchange (CSE) on Wednesday announced that it has approved the listing of €50 million in 13-week government treasury bills, following an auction held on December 14, 2026. The issue comprises 50,000…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "25129a40afd4",
+   "title": "Cypriot businesses face increasing fraud risks during holiday shopping season",
+   "link": "https://cyprus-mail.com/2026/12/16/cypriot-businesses-face-increasing-fraud-risks-during-holiday-shopping-season",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-16",
+   "summary": "Visa warns Cyprus SMEs about growing exposure to digital fraud Cypriot businesses have been urged to strengthen their cyber security measures during the busy Christmas shopping period, with Visa warning that fraud…",
+   "sectors": [
+    "tourism",
+    "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "b5ae9fab7123",
+   "title": "Strong economy, cautious banks: Cyprus lenders tighten household loan criteria",
+   "link": "https://cyprus-mail.com/2026/12/16/strong-economy-cautious-banks-cyprus-lenders-tighten-household-loan-criteria",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-16",
+   "summary": "Mortgage demand rises despite tougher lending standards Cyprus banks became more cautious about approving household loans in the third quarter of 2026, even as demand for mortgages and consumer credit continued to…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "366298133578",
    "title": "Regent and Majestic: the growing demand for business centres in Paphos",
@@ -4419,76 +4507,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "28c416101df8",
-   "title": "Motherwitch in Cyprus cinemas end of October",
-   "link": "https://www.financialmirror.com/2026/10/01/motherwitch-in-cyprus-cinemas-end-of-october/",
-   "source": "Financial Mirror",
-   "feed": "Financial Mirror: business",
-   "date": "2026-10-01",
-   "summary": "Motherwitch, a dark fantasy feature film, shot entirely in Cyprus, will be shown in local cinemas at the end of October, bringing century-old tradition, folklore and history to the big screen. Set at the end of the 19th…",
-   "sectors": [
-    "film"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "39f4ecc3b3bd",
-   "title": "Ambassador Fawaz Alshubaili: Cypriot businesspeople and investors can benefit from the facilities offered by the Kingdom of Saudi Arabia to foreign investors",
-   "link": "https://www.investcyprus.org.cy/ambassador-fawaz-alshubaili-cypriot-businesspeople-and-investors-can-benefit-from-the-facilities-offered-by-the-kingdom-of-saudi-arabia-to-foreign-investors/",
-   "source": "Invest Cyprus",
-   "feed": "Invest Cyprus",
-   "date": "2026-09-24",
-   "summary": "",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "625ee8b28b4d",
-   "title": "Czech Ambassador discusses stronger economic and business ties with CCCI President and Secretary General",
-   "link": "https://www.investcyprus.org.cy/czech-ambassador-discusses-stronger-economic-and-business-ties-with-ccci-president-and-secretary-general/",
-   "source": "Invest Cyprus",
-   "feed": "Invest Cyprus",
-   "date": "2026-09-24",
-   "summary": "",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "739e67b2c5dd",
-   "title": "Cyprus’ Honorary Consul in Mumbai discusses the India–Cyprus relationship and investment opportunities",
-   "link": "https://www.investcyprus.org.cy/cyprus-039-honorary-consul-in-mumbai-discusses-the-india-cyprus-relationship-and-investment-opportunities/",
-   "source": "Invest Cyprus",
-   "feed": "Invest Cyprus",
-   "date": "2026-08-24",
-   "summary": "",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "2cc147ac0b5e",
-   "title": "Austrian Ambassador: “Given Cyprus’ attractive business environment and strategic location, there is certainly potential for more Austrian investments”",
-   "link": "https://www.investcyprus.org.cy/austrian-ambassador-given-cyprus-attractive-business-environment-and-strategic-location-there-is-certainly-potential-for-more-austrian-investments-quot/",
-   "source": "Invest Cyprus",
-   "feed": "Invest Cyprus",
-   "date": "2026-08-24",
-   "summary": "",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4500,7 +4518,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -4510,7 +4528,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 14
+   "count": 11
   },
   {
    "name": "Invest Cyprus",
