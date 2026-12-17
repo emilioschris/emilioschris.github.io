@@ -1,7 +1,33 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-16T17:25Z",
+ "updated": "2026-12-17T13:31Z",
  "items": [
+  {
+   "id": "c9b3e5262a2b",
+   "title": "Understanding storytelling as legal practice in climate litigation",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/understanding-storytelling-as-legal-practice-in-climate-litigation/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-17",
+   "summary": "This commentary proposes understanding ‘storytelling as infrastructure’ and introduces a conceptual framework for examining its role in legal practice.",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "9f1bd03f87df",
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "link": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "source": "Bank of England news",
+   "school": null,
+   "date": "2026-12-17",
+   "summary": "Exchange of letters between the Governor and the Chancellor",
+   "kind": "news",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "5c32df1651de",
    "title": "How a mock legal judgment tests climate accountability for financial institutions",
@@ -25,6 +51,19 @@ window.AKADIMIA_FEED = {
    "date": "2026-12-16",
    "summary": "In this paper, the authors examine the optimal emissions cap in an emissions trading system that incorporates carbon dioxide removal.",
    "kind": "research",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "9965f1f906f0",
+   "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+   "link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-16",
+   "summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including…",
+   "kind": "news",
    "topics": [
     "energy-climate"
    ]
@@ -3531,7 +3570,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Carbon Brief",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "name": "Bank Underground (Bank of England staff blog)",
@@ -3546,7 +3585,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Bank of England news",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "UCL research (via OpenAlex)",
