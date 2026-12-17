@@ -1,8 +1,126 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-16T17:22Z",
+ "updated": "2026-12-17T13:21Z",
  "items": [
+  {
+   "id": "fdd543881e40",
+   "title": "Cyprus is short of 39,000 homes. What’s stopping them from being built?",
+   "link": "https://cyprus-mail.com/2026/12/17/cyprus-is-short-of-39000-homes-whats-stopping-them-from-being-built",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-17",
+   "summary": "Cyprus faces an estimated housing supply shortfall of 39,000 homes, despite recording its strongest property sales performance in almost two decades and a sharp increase in residential building permits, according to…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "50bc7a31b915",
+   "title": "Could Limassol’s next property hotspot be a village?",
+   "link": "https://cyprus-mail.com/2026/12/17/could-limassols-next-property-hotspot-be-a-village",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-17",
+   "summary": "The Limassol community of Pyrgos is facing growing pressure from residential development, with around 300 planning applications submitted as more families move away from the city centre in search of housing. Speaking to…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "10508b1eb797",
+   "title": "Cyprus looks to boost housing supply to bring down prices, says Ioannou",
+   "link": "https://cyprus-mail.com/2026/12/17/cyprus-looks-to-boost-housing-supply-to-bring-down-prices-says-ioannou",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-17",
+   "summary": "Interior Minister Constantinos Ioannou on Wednesday said the government was focusing on increasing the supply of housing to ease pressure on property prices in Cyprus, with approximately 15,000 residential units…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "ec0857801f22",
+   "title": "Cyprus land resales reach €686.6m in first nine months of 2026",
+   "link": "https://cyprus-mail.com/2026/12/17/cyprus-land-resales-reach-e686-6m-in-first-nine-months-of-2026",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-17",
+   "summary": "Cyprus recorded €686.6 million in resales of plots and land parcels during the first nine months of 2026, with Nicosia leading in transaction numbers, Limassol accounting for the highest total value and Aradippou…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "nicosia",
+    "limassol",
+    "larnaca"
+   ],
+   "entries": []
+  },
+  {
+   "id": "15c19c7e6027",
+   "title": "Lordos Hotels expects 2026 results to decline from previous year",
+   "link": "https://cyprus-mail.com/2026/12/17/lordos-hotels-expects-2026-results-to-decline-from-previous-year",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-17",
+   "summary": "Lordos Hotels (Holdings) Public Ltd on Thursday warned that its financial results for 2026 are expected to be lower than those recorded in 2025, signalling a weaker year for the Cyprus-listed hotel group. The company…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "601c8ebfc9dc",
+   "title": "Britain’s lead over Israel in Cyprus tourism has nearly halved in a year",
+   "link": "https://cyprus-mail.com/2026/12/17/britains-lead-over-israel-in-cyprus-tourism-has-nearly-halved-in-a-year",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-17",
+   "summary": "Tourist arrivals to Cyprus fell by 8.6 per cent in November, following October’s decline, as fewer visitors came from Britain, Germany and Poland, while arrivals from Israel and Greece went in the opposite direction…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "5bdb4ad722c8",
+   "title": "Cyprus Shipping shines at the 13th KEBE Business Leader Awards 2026",
+   "link": "https://cyprusshippingnews.com/2026/12/17/cyprus-shipping-shines-at-the-13th-kebe-business-leader-awards-2026/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-17",
+   "summary": "The Cyprus maritime cluster was strongly represented at the 13th KEBE Business Leader Awards, held last night at the Hilton […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "61f0e850309f",
+   "title": "Byzantine National Lifeboat Institution advances vessel relocation to Cyprus to establish C-SAR following North Atlantic Crossing",
+   "link": "https://cyprusshippingnews.com/2026/12/17/byzantine-national-lifeboat-institution-advances-vessel-relocation-to-cyprus-to-establish-c-sar-following-north-atlantic-crossing/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-17",
+   "summary": "After raising the historic Byzantine Naval ensign in Iceland—flown for the first time in 573 years—the Dutch-registered non-profit foundation has […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "185a869e530b",
    "title": "Cyprus must reform its electricity market to lower prices",
@@ -4383,130 +4501,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "a4973db0113a",
-   "title": "Greece or Cyprus, where does your salary go further when renting or buying a home?",
-   "link": "https://cyprus-mail.com/2026/10/09/greece-or-cyprus-where-does-your-salary-go-further-when-renting-or-buying-a-home",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-09",
-   "summary": "Renting a two-bedroom flat in Limassol can swallow as much as 91 per cent of an average salary, emphasising the growing cost of housing in Cyprus and the widening gap with Greece, where rents and property prices remain…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [
-    "limassol"
-   ],
-   "entries": []
-  },
-  {
-   "id": "05cb88ecc568",
-   "title": "Cyprus and Israel to discuss Aphrodite gas reservoir next week",
-   "link": "https://cyprus-mail.com/2026/10/09/cyprus-and-israel-to-discuss-aphrodite-gas-reservoir-next-week",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-09",
-   "summary": "Cyprus and Israel will hold a new round of online talks next week to reach an agreement on the cross-border gas reservoir between Cyprus’s Aphrodite field and Israel’s Yishai field, the Cyprus News Agency reported on…",
-   "sectors": [
-    "energy"
-   ],
-   "districts": [
-    "offshore"
-   ],
-   "entries": [
-    "aphrodite-field"
-   ]
-  },
-  {
-   "id": "1019cce86de5",
-   "title": "Cyprus restaurant owners call for winter incentives to help extend tourist season",
-   "link": "https://cyprus-mail.com/2026/10/09/cyprus-restaurant-owners-call-for-winter-incentives-to-help-extend-tourist-season",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-09",
-   "summary": "Cyprus hospitality sector sees September occupancy surpass 80 per cent Restaurants and bars across Cyprus recorded occupancy rates of more than 80 per cent in September, with the head of the Cyprus Hospitality Owners…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "320d63f8befc",
-   "title": "Can the Cyprus economy keep growing without solving the housing issue?",
-   "link": "https://cyprus-mail.com/2026/10/08/can-the-cyprus-economy-keep-growing-without-solving-the-housing-issue",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-08",
-   "summary": "In recent years, Cyprus set an ambitious goal and made significant progress towards it. It created a more attractive environment for international companies and professionals, while giving Cypriots abroad greater…",
-   "sectors": [
-    "real-estate",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "af1120a497b1",
-   "title": "Limassol leads Cyprus property surge as sales near 15,000",
-   "link": "https://cyprus-mail.com/2026/10/07/limassol-leads-cyprus-property-surge-as-sales-near-15000",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-07",
-   "summary": "Cyprus’ property market continued to expand in September, with sale contracts reaching 14,969 during the first nine months of 2026 and activity remaining above last year’s levels in every month so far. A total of 1,681…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [
-    "limassol"
-   ],
-   "entries": []
-  },
-  {
-   "id": "92a57ce36a9d",
-   "title": "Cyprus tourism budget cut by nearly €15m for 2027",
-   "link": "https://cyprus-mail.com/2026/10/07/cyprus-tourism-budget-cut-by-nearly-e15m-for-2027",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-07",
-   "summary": "Cyprus’ Deputy Ministry of Tourism is set to see its budget fall by nearly €15 million in 2027, mainly as spending linked to the island’s 2026 EU Council presidency comes to an end. According to the government’s…",
-   "sectors": [
-    "tourism",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "d2215c870703",
-   "title": "Paphos praised for green projects, boosting sustainable tourism credentials",
-   "link": "https://cyprus-mail.com/2026/10/07/paphos-praised-for-green-projects-boosting-sustainable-tourism-credentials",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-07",
-   "summary": "Three municipalities in the Paphos region have received Green City of Cyprus titles at the Cyprus Environmental Awards 2025, with the Paphos regional tourism board (Etap Paphos) highlighting their efforts in…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [
-    "paphos"
-   ],
-   "entries": []
-  },
-  {
-   "id": "bd10f95d5026",
-   "title": "From a dream to building bridges between Cyprus and China",
-   "link": "https://www.financialmirror.com/2026/10/02/from-a-dream-to-building-bridges-between-cyprus-and-china/",
-   "source": "Financial Mirror",
-   "feed": "Financial Mirror: property",
-   "date": "2026-10-02",
-   "summary": "By Chris Michael Twenty-eight years ago, two young people from China arrived in Cyprus as students, full of dreams and aspirations for the future. At the time, they could not have imagined that this sun-soaked…",
-   "sectors": [
-    "education"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4528,7 +4522,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Invest Cyprus",
@@ -4558,7 +4552,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 0
+   "count": 2
   }
  ]
 };
