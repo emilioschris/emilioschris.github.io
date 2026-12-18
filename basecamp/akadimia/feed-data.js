@@ -1,7 +1,101 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-17T13:31Z",
+ "updated": "2026-12-18T13:03Z",
  "items": [
+  {
+   "id": "25757d8770bf",
+   "title": "The road to Baku: the carbon cost of getting to COP29 in Azerbaijan",
+   "link": "https://doi.org/10.14324/111.444/ucloe.3307",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2027-01-12",
+   "summary": "UCL Open Environment · Harriet Brown, Simon Chin-Yee, Jonathan Barnsley et al.",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "development-inequality"
+   ]
+  },
+  {
+   "id": "73f5f1205d1d",
+   "title": "Shrinking the herd without offshoring emissions: data and policy considerations for the UK’s agri-food system in a changing climate",
+   "link": "https://www.lse.ac.uk/granthaminstitute/publication/shrinking-the-herd-without-offshoring-emissions-data-and-policy-considerations-for-the-uks-agri-food-system-in-a-changing-climate/",
+   "source": "Grantham Research Institute: publications",
+   "school": "lse",
+   "date": "2026-12-18",
+   "summary": "This report examines the relationship between UK meat and dairy consumption and domestic livestock numbers, and explores policies to support reductions in agricultural greenhouse gas emissions.",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "food-agriculture"
+   ]
+  },
+  {
+   "id": "9437dcb33fc9",
+   "title": "Your innovation gates are forecasts – start backtesting them",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/18/your-innovation-gates-are-forecasts-start-backtesting-them/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-18",
+   "summary": "Innovation gates are decision points at which organisations determine whether projects should receive further investment. Drawing on his experience in pharmaceutical R&D, David Adler argues that organisations should…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "d42e29827b94",
+   "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+   "link": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-18",
+   "summary": "The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "cdb23b94f414",
+   "title": "Revealed: UK falls £170m short of forest-finance pledge – after claiming it was ‘exceeded’",
+   "link": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-18",
+   "summary": "The UK has fallen nearly £170m short of a funding pledge to protect forests in developing countries, according to data…",
+   "kind": "news",
+   "topics": [
+    "finance-markets",
+    "development-inequality"
+   ]
+  },
+  {
+   "id": "88688e320487",
+   "title": "US monetary shocks and persistent losses",
+   "link": "https://bankunderground.co.uk/2026/12/18/us-monetary-shocks-and-persistent-losses/",
+   "source": "Bank Underground (Bank of England staff blog)",
+   "school": null,
+   "date": "2026-12-18",
+   "summary": "Aydan Dogan and Ozgen Ozturk When higher interest rates dampen firms’ earnings, they cut back on innovation, which results in persistent productivity loss. In a new paper, we argue that the loss is not distributed…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "31a0f67b9a2d",
+   "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
+   "link": "https://www.bankofengland.co.uk/news/2026/december/pra-fca-and-lloyds-implement-coordinated-approach-to-appointments-for-the-lloyds-market",
+   "source": "Bank of England news",
+   "school": null,
+   "date": "2026-12-18",
+   "summary": "The Prudential Regulation Authority (PRA), Financial Conduct Authority (FCA) and the Society of Lloyd’s (Lloyd’s) have agreed to take forward a new approach for senior management function appointments at Lloyd’s…",
+   "kind": "news",
+   "topics": [
+    "finance-markets"
+   ]
+  },
   {
    "id": "c9b3e5262a2b",
    "title": "Understanding storytelling as legal practice in climate litigation",
@@ -26,6 +120,46 @@ window.AKADIMIA_FEED = {
    "kind": "news",
    "topics": [
     "finance-markets"
+   ]
+  },
+  {
+   "id": "d0007d7b687f",
+   "title": "Rethinking Refuge: Why the West should carry more responsibility for refugees",
+   "link": "https://blogs.lse.ac.uk/internationaldevelopment/2026/12/17/rethinking-refuge-why-the-west-should-carry-more-responsibility-for-refugees/",
+   "source": "LSE International Development",
+   "school": "lse",
+   "date": "2026-12-17",
+   "summary": "As Western nations increasingly restrict refugee protections, developing countries continue to shoulder the greatest responsibility for displacement. MSc Development Studies student, Nour Bahloul explores why wealthier…",
+   "kind": "blog",
+   "topics": [
+    "development-inequality"
+   ]
+  },
+  {
+   "id": "d2d64d097eeb",
+   "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+   "link": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2026-12-17",
+   "summary": "UK prime minister Andy Burnham’s new 10-year plan says the country will “not turn away from tackling” the “national security”…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
+   "id": "75c3819eb79b",
+   "title": "Mechanisms and effects of Government’s carbon reduction policies: empirical evidence from a panel of Chinese provinces",
+   "link": "https://doi.org/10.3389/fenvs.2026.1970082",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-17",
+   "summary": "Frontiers in Environmental Science · Yaoyao Wang",
+   "kind": "research",
+   "topics": [
+    "energy-climate",
+    "development-inequality"
    ]
   },
   {
@@ -948,7 +1082,7 @@ window.AKADIMIA_FEED = {
    "source": "UCL research (via OpenAlex)",
    "school": "ucl",
    "date": "2026-11-22",
-   "summary": "Energy Economics · Marcell T. Kurbucz, Bo Pieter Johannes Andrée",
+   "summary": "Energy Economics · Marcell Tamás Kurbucz, Bo Pieter Johannes Andrée",
    "kind": "research",
    "topics": [
     "energy-climate",
@@ -3550,12 +3684,12 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "name": "Grantham Research Institute: publications",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "LSE Business Review",
@@ -3565,7 +3699,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE International Development",
    "ok": true,
-   "count": 3
+   "count": 4
   },
   {
    "name": "Carbon Brief",
@@ -3575,7 +3709,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Bank Underground (Bank of England staff blog)",
    "ok": true,
-   "count": 7
+   "count": 8
   },
   {
    "name": "Our World in Data",
@@ -3585,12 +3719,12 @@ window.AKADIMIA_FEED = {
   {
    "name": "Bank of England news",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "name": "Skidmore research (via OpenAlex)",
