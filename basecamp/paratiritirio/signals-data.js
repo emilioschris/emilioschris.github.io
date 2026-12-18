@@ -1,8 +1,81 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-17T13:21Z",
+ "updated": "2026-12-18T12:56Z",
  "items": [
+  {
+   "id": "b3b652a8a3e9",
+   "title": "Cyprus slashes public debt faster than almost anywhere in EU, enters 2027 on strong footing",
+   "link": "https://cyprus-mail.com/2026/12/18/cyprus-slashes-public-debt-faster-than-almost-anywhere-in-eu-enters-2027-on-strong-footing",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-18",
+   "summary": "Cyprus recorded the second-highest fiscal surplus-to-GDP ratio for the first nine months of 2026 in the past decade, as public finances continued to outperform expectations despite higher inflation, geopolitical…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "8c27157c9baa",
+   "title": "CySEC draws attention to new EU crypto investor safeguards",
+   "link": "https://cyprus-mail.com/2026/12/18/cysec-draws-attention-to-new-eu-crypto-investor-safeguards",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-18",
+   "summary": "ESMA warns of fraud and losses linked to unauthorised crypto providers The Cyprus Securities and Exchange Commission (CySEC) has drawn attention to a European Securities and Markets Authority (ESMA) warning urging…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "398251646e0c",
+   "title": "Cyprus cooperative company extends €42m share offer deadline to July 2027",
+   "link": "https://cyprus-mail.com/2026/12/18/cyprus-cooperative-company-extends-e42m-share-offer-deadline-to-july-2027",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-18",
+   "summary": "The Pancyprian Cooperative Holding and Cooperative Promotion Company has extended its share sale deadline to July 2027, while warning investors that fundraising so far remains limited and that changes to cooperative…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "25aecf3537d5",
+   "title": "Announcement of the candidature of the Republic of Cyprus for re-election to the Council of the International Maritime Organization (IMO)",
+   "link": "https://cyprusshippingnews.com/2026/12/18/announcement-of-the-candidature-of-the-republic-of-cyprus-for-re-election-to-the-council-of-the-international-maritime-organization-imo/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-18",
+   "summary": "The Shipping Deputy Minister, Ms Marina Hadjimanolis, announced the candidacy of the Republic of Cyprus for re-election to the Council […]",
+   "sectors": [
+    "shipping",
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "e2c312315b96",
+   "title": "Cyprus-designed Maldivia 45 fast ferry beats its predictions in sea trials",
+   "link": "https://cyprusshippingnews.com/2026/12/18/cyprus-designed-maldivia-45-fast-ferry-beats-its-predictions-in-sea-trials/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-18",
+   "summary": "Paphos-based AEOMAR designed the 14.78 m carbon composite ferry for Maldivia Shipyard and now offers its design, engineering and newbuild […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [
+    "paphos"
+   ],
+   "entries": []
+  },
   {
    "id": "fdd543881e40",
    "title": "Cyprus is short of 39,000 homes. What’s stopping them from being built?",
@@ -4426,81 +4499,6 @@ PARATIRITIRIO.signals = {
    "entries": [
     "paphos-foreign-buyers"
    ]
-  },
-  {
-   "id": "c38eb64b2ea0",
-   "title": "Aegean Airlines to continue flying to and from Paphos in 2027",
-   "link": "https://cyprus-mail.com/2026/10/13/aegean-airlines-to-continue-flying-to-and-from-paphos-in-2027",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-13",
-   "summary": "Aegean Airlines will maintain its flight routes to and from Paphos International Airport in 2027, providing continued air links with Athens and onward connections to key European tourism markets, the Paphos regional…",
-   "sectors": [
-    "tourism",
-    "infrastructure"
-   ],
-   "districts": [
-    "paphos"
-   ],
-   "entries": []
-  },
-  {
-   "id": "c1ef6cde358c",
-   "title": "Too many homes, too few buyers? CEO warns of Cyprus property market risks",
-   "link": "https://cyprus-mail.com/2026/10/12/too-many-homes-too-few-buyers-ceo-warns-of-cyprus-property-market-risks",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-12",
-   "summary": "Cyprus’ property market is facing a growing imbalance between what developers are building and what local buyers can afford, with Ask Wire founder and CEO Pavlos Loizou warning that a surge in building permits could put…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "92dbadad634c",
-   "title": "Paphos tourism board launches free guided tours to highlight cultural heritage",
-   "link": "https://cyprus-mail.com/2026/10/12/paphos-tourism-board-launches-free-guided-tours-to-highlight-cultural-heritage",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-12",
-   "summary": "The first free guided tour of Ierokipia’s historic centre has been completed successfully, with the Paphos regional tourism board (Etap Paphos) reporting positive feedback and growing interest in upcoming tours. The…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [
-    "paphos"
-   ],
-   "entries": []
-  },
-  {
-   "id": "ebcedd6874ec",
-   "title": "Cyprus construction prices rise 4.9 per cent as production growth remains modest",
-   "link": "https://cyprus-mail.com/2026/10/09/cyprus-construction-prices-rise-4-9-per-cent-as-production-growth-remains-modest",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-09",
-   "summary": "Cyprus’ construction sector recorded annual production growth of 1.1 per cent during the second quarter of 2026, while output prices increased by 4.9 per cent, according to figures released by the statistical service…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "2aaa6962f570",
-   "title": "Cyprus property professionals highlight permit delays and housing supply needs",
-   "link": "https://cyprus-mail.com/2026/10/09/cyprus-property-professionals-highlight-permit-delays-and-housing-supply-needs",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-09",
-   "summary": "Cyprus’ property valuation professionals have called for faster building permit approvals, formal access to reliable property data and regular safety inspections of buildings, as the sector seeks to improve housing…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4522,7 +4520,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
    "name": "Invest Cyprus",
@@ -4552,7 +4550,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 2
+   "count": 4
   }
  ]
 };
