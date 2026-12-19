@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-18T13:03Z",
+ "updated": "2026-12-19T12:34Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -243,12 +243,12 @@ window.AKADIMIA_FEED = {
   },
   {
    "id": "b501ef6d4bb9",
-   "title": "Supporting and standardizing climate services in Europe and beyond: Climateurope2 final consortium synthesis report.",
+   "title": "Supporting and standardizing climate services in Europe and beyond: Climateurope2 final consortium synthesis report",
    "link": "https://doi.org/10.5281/zenodo.25236346",
    "source": "UCL research (via OpenAlex)",
    "school": "ucl",
    "date": "2026-12-15",
-   "summary": "Zenodo (CERN European Organization for Nuclear Research) · Asuncion St.Clair, Eelco Kruizinga, Paula Checchia et al.",
+   "summary": "Zenodo (CERN European Organization for Nuclear Research) · Asuncion St.Clair, Saioa Zorita, Eelco Kruizinga et al.",
    "kind": "research",
    "topics": [
     "energy-climate"
