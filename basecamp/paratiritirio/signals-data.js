@@ -1,8 +1,23 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-18T12:56Z",
+ "updated": "2026-12-19T12:26Z",
  "items": [
+  {
+   "id": "a822d2b5a149",
+   "title": "CSE announces Christmas and New Year trading schedule",
+   "link": "https://cyprus-mail.com/2026/12/19/cse-announces-christmas-and-new-year-trading-schedule",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-19",
+   "summary": "The Cyprus Stock Exchange (CSE) will suspend trading and settlement operations on five public holidays during the Christmas and New Year period, while adjusting public reception hours on two other dates, according to an…",
+   "sectors": [
+    "tourism",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "b3b652a8a3e9",
    "title": "Cyprus slashes public debt faster than almost anywhere in EU, enters 2027 on strong footing",
@@ -74,6 +89,53 @@ PARATIRITIRIO.signals = {
    "districts": [
     "paphos"
    ],
+   "entries": []
+  },
+  {
+   "id": "34008fb0a0bb",
+   "title": "Bank of Cyprus sets date for 2027 annual general meeting",
+   "link": "https://cyprus-mail.com/2026/12/18/bank-of-cyprus-sets-date-for-2027-annual-general-meeting",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-18",
+   "summary": "The Bank of Cyprus Holdings Public Limited Company will hold its next annual general meeting on May 14, 2027, the group announced on Friday. In a statement, the company added that further details would be announced in…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "936440eefc4f",
+   "title": "CBC governor Patsalides warns energy shock will keep Cyprus inflation elevated",
+   "link": "https://cyprus-mail.com/2026/12/18/cbc-governor-patsalides-warns-energy-shock-will-keep-cyprus-inflation-elevated",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-18",
+   "summary": "Central Bank of Cyprus (CBC) governor Christodoulos Patsalides on Friday warned that prolonged energy price pressures could keep inflation elevated in Cyprus for longer than previously expected, following the European…",
+   "sectors": [
+    "energy",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "03f22a787918",
+   "title": "National Bank backs Greece-Cyprus dialogue as platinum sponsor",
+   "link": "https://cyprus-mail.com/2026/12/18/national-bank-backs-greece-cyprus-dialogue-as-platinum-sponsor",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-18",
+   "summary": "The National Bank of Greece took part in the Hellenic Horizons 2026 conference in Athens on December 7, supporting the event as a platinum sponsor and contributing to discussions on strategic cooperation, geopolitical…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
    "entries": []
   },
   {
@@ -4435,70 +4497,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "bfca634fcba1",
-   "title": "‘If electricity does not come to Cyprus, we will not pay’, Damianos says of GSI",
-   "link": "https://cyprus-mail.com/2026/10/19/if-electricity-does-not-come-to-cyprus-we-will-not-pay-damianos-says-of-gsi",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-19",
-   "summary": "Energy Minister Michael Damianos on Monday stressed the Cyprus government putting money forward for the construction of the Great Sea Interconnector is conditional on there being progress made in its construction…",
-   "sectors": [
-    "energy",
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": [
-    "great-sea-interconnector"
-   ]
-  },
-  {
-   "id": "c9818c5bec78",
-   "title": "Cyprus tourism recovery picks up momentum with strongest September on record",
-   "link": "https://cyprus-mail.com/2026/10/19/cyprus-tourism-is-closing-the-gap-though-not-everyone-is-coming-back",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-19",
-   "summary": "Cyprus recorded its strongest September for tourist arrivals on record, with visitor numbers rising by 1.8 per cent year-on-year as increased arrivals from Israel, Britain and Greece helped offset steep declines across…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "1cbe1b19eabb",
-   "title": "Averof calls for lifting of energy sanctions on Russia",
-   "link": "https://cyprus-mail.com/2026/10/16/averof-calls-for-lifting-of-energy-sanctions-on-russia",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-16",
-   "summary": "Former Disy leader Averof Neophytou on Friday called for energy sanctions levied by the European Union on Russia to be lifted in light of rising energy prices in Cyprus and across the bloc, despite the war in Ukraine…",
-   "sectors": [
-    "energy"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "c1611c4ee2c2",
-   "title": "Strongest September on record for Cyprus property: 1,681 sales, up 13%, as the nine-month total reaches 14,969",
-   "link": "https://cyprus-mail.com/2026/10/13/strongest-september-on-record-for-cyprus-property-1681-sales-up-13-as-the-nine-month-total-reaches-14969",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-13",
-   "summary": "Contracts of sale across Cyprus are running 14% ahead of 2025; Larnaca grows fastest, Limassol stays largest, and foreign buyers sign more than two in every five contracts. Buyers deposited 1,681 contracts of sale with…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [
-    "limassol",
-    "larnaca"
-   ],
-   "entries": [
-    "paphos-foreign-buyers"
-   ]
   }
  ],
  "sources": [
@@ -4520,7 +4518,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 13
+   "count": 12
   },
   {
    "name": "Invest Cyprus",
@@ -4545,7 +4543,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "Cyprus Shipping News",
