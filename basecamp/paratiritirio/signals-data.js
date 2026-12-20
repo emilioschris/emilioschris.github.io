@@ -1,8 +1,22 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-19T12:26Z",
+ "updated": "2026-12-20T12:32Z",
  "items": [
+  {
+   "id": "7944ddf544ba",
+   "title": "Cyprus hotels 40% full for December",
+   "link": "https://cyprus-mail.com/2026/12/20/cyprus-hotels-40-full-for-december",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-20",
+   "summary": "More hotel units are operating this year during the winter season than last year; however demand is declining and occupancy rates remain at low levels, president of the Pancyprian Hoteliers Association (Pasyxe), Yiannos…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "a822d2b5a149",
    "title": "CSE announces Christmas and New Year trading schedule",
@@ -4483,20 +4497,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "260ac9a096d3",
-   "title": "Cyprus property sales soar to €3.7bn",
-   "link": "https://cyprus-mail.com/2026/10/19/cyprus-property-sales-soar-to-e3-7bn",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-19",
-   "summary": "Property transfers in Cyprus reached €3.72 billion in the first nine months of 2026, while deposited sales contracts rose 14 per cent year-on-year to 14,969, according to figures released by the Real Estate Agents…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4543,7 +4543,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Cyprus Shipping News",
