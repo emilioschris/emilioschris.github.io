@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-19T12:34Z",
+ "updated": "2026-12-21T15:50Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -14,6 +14,19 @@ window.AKADIMIA_FEED = {
    "topics": [
     "energy-climate",
     "development-inequality"
+   ]
+  },
+  {
+   "id": "02528183a13c",
+   "title": "Tackling misinformation about energy bills",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/tackling-misinformation-about-energy-bills/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-21",
+   "summary": "Bob Ward argues that a detailed analysis of energy bills shows it is the price of gas, not net zero policies, that is driving the steep increase on 1 January 2027, despite claims from some parts of the media and…",
+   "kind": "news",
+   "topics": [
+    "energy-climate"
    ]
   },
   {
