@@ -1,8 +1,87 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-20T12:32Z",
+ "updated": "2026-12-21T15:40Z",
  "items": [
+  {
+   "id": "7e41e653de3d",
+   "title": "Cyprus has a €3.76bn building pipeline and a clear preference for flats",
+   "link": "https://cyprus-mail.com/2026/12/21/cyprus-has-a-e3-76bn-building-pipeline-and-a-clear-preference-for-flats",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-21",
+   "summary": "Cyprus recorded a decline in building permit approvals in September 2026, with the state statistical service (Cystat) reporting on Monday that 742 permits were authorised, down 6.4 per cent compared with the same month…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "763a3609c8f6",
+   "title": "Cyprus faces a race against time to get its airports Schengen-ready",
+   "link": "https://cyprus-mail.com/2026/12/21/cyprus-faces-a-race-against-time-to-get-its-airports-schengen-ready",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-21",
+   "summary": "Cyprus is preparing to introduce Europe’s biometric border control system just weeks before its busiest travel season, as tenders for €440,000 worth of new passport control booths at Larnaca and Paphos airports reaching…",
+   "sectors": [
+    "infrastructure"
+   ],
+   "districts": [
+    "larnaca",
+    "paphos"
+   ],
+   "entries": []
+  },
+  {
+   "id": "f35560d10f7d",
+   "title": "Limassol’s next big tourism attraction could be a bus ride",
+   "link": "https://cyprus-mail.com/2026/12/21/limassols-next-big-tourism-attraction-could-be-a-bus-ride",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-21",
+   "summary": "Kourion municipality is drawing up plans to connect the region’s archaeological sites, historic monuments and surrounding communities through a hop-on, hop-off electric bus service, allowing visitors to explore…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "387903858b80",
+   "title": "Quanloop Limited granted CySEC investment firm licence as it sets sights on EU expansion",
+   "link": "https://cyprus-mail.com/2026/12/21/quanloop-limited-granted-cysec-investment-firm-licence-as-it-sets-sights-on-eu-expansion",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-21",
+   "summary": "Limassol-based Quanloop Limited on December 20 announced that it has been granted a Cyprus Investment Firm (CIF) licence by the Cyprus Securities and Exchange Commission (CySEC). The licence, number 472/26, was granted…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
+  {
+   "id": "d5241ddc0e92",
+   "title": "Save the date for the 4th CSN Cyprus Shipping Debate “Shipping: Predicting an Unpredictable Future” – 20 January 2027",
+   "link": "https://cyprusshippingnews.com/2026/12/21/save-the-date-for-the-4th-csn-cyprus-shipping-debate-shipping-predicting-an-unpredictable-future-20-january-2027/",
+   "source": "Cyprus Shipping News",
+   "feed": "Cyprus Shipping News",
+   "date": "2026-12-21",
+   "summary": "4th CSN Cyprus Shipping Debate “Shipping: Predicting an Unpredictable Future” Date: 20 January 2027 Time: 16:00-19:00 Venue: Columbia Plaza, Limassol The fourth […]",
+   "sectors": [
+    "shipping"
+   ],
+   "districts": [
+    "limassol"
+   ],
+   "entries": []
+  },
   {
    "id": "7944ddf544ba",
    "title": "Cyprus hotels 40% full for December",
@@ -4424,79 +4503,6 @@ PARATIRITIRIO.signals = {
    "entries": [
     "great-sea-interconnector"
    ]
-  },
-  {
-   "id": "b50f545a90ba",
-   "title": "Cyprus developers focus on sub-€300,000 homes amid shifting demand",
-   "link": "https://cyprus-mail.com/2026/10/20/cyprus-developers-focus-on-sub-e300000-homes-amid-shifting-demand",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-20",
-   "summary": "Paphos increased its share of Cyprus’ off-plan housing market in the third quarter of 2026, while Limassol strengthened its position by transaction value, as recorded sales of apartments and houses under construction or…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [
-    "limassol",
-    "paphos"
-   ],
-   "entries": []
-  },
-  {
-   "id": "9cfe49b68a16",
-   "title": "Cypriots stress energy as MEPs discuss Mediterranean pact",
-   "link": "https://cyprus-mail.com/2026/10/20/cypriots-stress-energy-as-meps-discuss-mediterranean-pact",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-20",
-   "summary": "Cypriot members of the European Parliament on Tuesday evening stressed the importance of building up the Mediterranean region’s energy sector as the Strasbourg plenary session discussed the parliament’s latest motion…",
-   "sectors": [
-    "energy"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "5dfe8e29324b",
-   "title": "UK bookings for 2027 fall by up to 30 per cent as Cyprus hoteliers sound alarm",
-   "link": "https://cyprus-mail.com/2026/10/20/uk-bookings-for-2027-fall-by-up-to-30-per-cent-as-cyprus-hoteliers-sound-alarm",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-20",
-   "summary": "Advance bookings from Britain’s three largest tour operators for 2027 are running between 20 and 30 per cent below last year’s levels, raising fresh concerns for Cyprus’ tourism industry despite signs of recovery…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "3954a0780b3f",
-   "title": "Resident-to-tourist ratio places Cyprus third across EU",
-   "link": "https://cyprus-mail.com/2026/10/20/resident-to-tourist-ratio-places-cyprus-third-across-eu",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-20",
-   "summary": "Cyprus recorded the third-highest tourism intensity in the European Union in 2025, with an average of 19.4 nights spent in tourist accommodation per resident, according to a report from Eurostat. The island ranked…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "fabaa7aed616",
-   "title": "No relief for Cyprus builders as construction material prices keep rising",
-   "link": "https://cyprus-mail.com/2026/10/19/no-relief-for-cyprus-builders-as-construction-material-prices-keep-rising",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-19",
-   "summary": "Construction material prices in Cyprus increased for another month in September, with electrical fixtures, plastics and aluminium products recording some of the largest annual rises, according to figures released on…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4513,12 +4519,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Invest Cyprus",
@@ -4548,7 +4554,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 4
+   "count": 3
   }
  ]
 };
