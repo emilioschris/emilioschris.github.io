@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-21T15:50Z",
+ "updated": "2026-12-22T14:23Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -27,6 +27,32 @@ window.AKADIMIA_FEED = {
    "kind": "news",
    "topics": [
     "energy-climate"
+   ]
+  },
+  {
+   "id": "3da324860183",
+   "title": "LSE report calls for targeted cuts to UK livestock numbers",
+   "link": "https://www.lse.ac.uk/granthaminstitute/news/lse-report-calls-for-targeted-cuts-to-uk-livestock-numbers/",
+   "source": "Grantham Research Institute: news",
+   "school": "lse",
+   "date": "2026-12-21",
+   "summary": "The Scottish Farmer covers a recent Grantham Insitute report that examines the relationship between UK meat and dairy consumption and domestic livestock numbers.",
+   "kind": "news",
+   "topics": [
+    "food-agriculture"
+   ]
+  },
+  {
+   "id": "3bae37f65998",
+   "title": "Generative AI and Labor Market: Evidence from China Online Recruitment Data",
+   "link": "https://doi.org/10.54254/2754-1169/2026.ab40377",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-21",
+   "summary": "Advances in Economics Management and Political Sciences · Zhengqing Shen",
+   "kind": "research",
+   "topics": [
+    "development-inequality"
    ]
   },
   {
@@ -3697,7 +3723,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Grantham Research Institute: news",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "Grantham Research Institute: publications",
@@ -3732,7 +3758,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "Bank of England news",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "name": "UCL research (via OpenAlex)",
