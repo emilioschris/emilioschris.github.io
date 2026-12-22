@@ -1,8 +1,111 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-21T15:40Z",
+ "updated": "2026-12-22T14:15Z",
  "items": [
+  {
+   "id": "8a406fb5175a",
+   "title": "Petrol prices drop in Cyprus, yet diesel inches up and annual costs stay steep",
+   "link": "https://cyprus-mail.com/2026/12/22/petrol-prices-drop-in-cyprus-yet-diesel-inches-up-and-annual-costs-stay-steep",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-22",
+   "summary": "Cyprus bucks EU fuel price slowdown as annual inflation stays above September levels Fuel price inflation in Cyprus accelerated to 26.1 per cent in November 2026 compared with the same month a year earlier, making the…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "84bf803bd794",
+   "title": "Cyprus could have saved €2.5bn with timely natural gas imports",
+   "link": "https://cyprus-mail.com/2026/12/22/cyprus-could-have-saved-e2-5bn-with-timely-natural-gas-imports",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-22",
+   "summary": "Cyprus could have saved approximately €2.5 billion between 2020 and 2029 had natural gas been introduced on time, according to an audit office report published on Tuesday, which also revealed that €300 million had been…",
+   "sectors": [
+    "energy"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "448ac57438eb",
+   "title": "Cyprus eyes 2027 tourism rebound after a bruising 2026",
+   "link": "https://cyprus-mail.com/2026/12/22/cyprus-eyes-2027-tourism-rebound-after-a-bruising-2026",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-22",
+   "summary": "Cyprus weighs tourism prospects after difficult year for sector Cyprus is cautiously optimistic about the prospects of its tourism sector in 2027, Deputy Minister of Tourism Kostas Koumis said following a meeting with…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "61f1ddc52d52",
+   "title": "Eurobank CEO Karavias highlights Cyprus’ growing role in regional expansion",
+   "link": "https://cyprus-mail.com/2026/12/22/eurobank-ceo-karavias-highlights-cyprus-growing-role-in-regional-expansion",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-22",
+   "summary": "Bank chief outlines landmark year for Eurobank and its Cyprus operations Eurobank has become Cyprus’ largest banking and insurance group in terms of assets and deposits, chief executive officer Fokion Karavias has said…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "eurobank-hellenic"
+   ]
+  },
+  {
+   "id": "9010f68cbdf5",
+   "title": "Cyprus investors face Christmas Eve suspension of fund withdrawals",
+   "link": "https://cyprus-mail.com/2026/12/22/cyprus-investors-face-christmas-eve-suspension-of-fund-withdrawals",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-22",
+   "summary": "CySEC cites holiday period market closures in its decision The Cyprus Securities and Exchange Commission (CySEC) has announced that investors will be unable to redeem units in certain investment funds on December 24…",
+   "sectors": [
+    "tourism",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "18e8d2266c2b",
+   "title": "Bank of Cyprus CEO named Cyprus Manager of the Year 2026",
+   "link": "https://cyprus-mail.com/2026/12/22/bank-of-cyprus-ceo-named-cyprus-manager-of-the-year-2026",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-22",
+   "summary": "Bank of Cyprus (BoC) chief executive officer Panicos Nicolaou has been named Cyprus Manager of the Year 2026 at the Manager of the Year Awards held in Athens, in recognition of his leadership and contribution to…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "27a54381ae8d",
+   "title": "The Next Cyberattack Could Be Powered by AI. Is Your Business Ready?",
+   "link": "https://cyprusprofile.com/articles/next-cyberattack-could-be-powered-ai-your-business-ready",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-12-22",
+   "summary": "Cyberattacks: A Threat No Organisation Can Afford to Ignore Imagine a single cyberattack bringing business operations to a standstill. Confidential information becomes inaccessible, customer data is exposed, essential…",
+   "sectors": [
+    "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "7e41e653de3d",
    "title": "Cyprus has a €3.76bn building pipeline and a clear preference for flats",
@@ -80,6 +183,20 @@ PARATIRITIRIO.signals = {
    "districts": [
     "limassol"
    ],
+   "entries": []
+  },
+  {
+   "id": "1e884edea866",
+   "title": "Grant Thornton Cyprus launches GT Augment",
+   "link": "https://cyprusprofile.com/articles/grant-thornton-cyprus-launches-gt-augment",
+   "source": "Cyprus Profile",
+   "feed": "Cyprus Profile",
+   "date": "2026-12-21",
+   "summary": "Grant Thornton Cyprus announces the launch of GT Augment, the firm’s approach to the use of artificial intelligence across its work. GT Augment brings together the technology, standards, governance and training that…",
+   "sectors": [
+    "tech"
+   ],
+   "districts": [],
    "entries": []
   },
   {
@@ -4379,130 +4496,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "005f6d7b5325",
-   "title": "EU construction output rebounds in August as Cyprus faces rising costs",
-   "link": "https://cyprus-mail.com/2026/10/25/eu-construction-output-rebounds-in-august-as-cyprus-faces-rising-costs",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-25",
-   "summary": "Construction production across the euro area and the European Union rebounded in August, with monthly output rising by 1.8 per cent and 2 per cent respectively, according to a report from Eurostat. The increase followed…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "38c26d63cd8c",
-   "title": "Cyprus looks beyond investment to build innovation economy",
-   "link": "https://cyprusprofile.com/articles/cyprus-looks-beyond-investment-to-build-innovation-economy",
-   "source": "Cyprus Profile",
-   "feed": "Cyprus Profile",
-   "date": "2026-10-25",
-   "summary": "Interview with Marios Tannousis, Invest Cyprus Cyprus has proved it can attract international technology companies. The bigger challenge now is turning that success into businesses that are built, funded and scaled on…",
-   "sectors": [
-    "tech",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "7cefbdf69317",
-   "title": "Cyprus to use big chunk of €59.4m tourism budget on promotion and product enrichment",
-   "link": "https://cyprus-mail.com/2026/10/23/cyprus-to-use-big-chunk-of-e59-4m-tourism-budget-on-promotion-and-product-enrichment",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-23",
-   "summary": "Tourism sector success cannot be guaranteed, warns Cypriot minister Cyprus tourism arrivals fell by 5.6 per cent in the first nine months of 2026 compared with the previous year, recovering from a much sharper decline…",
-   "sectors": [
-    "tourism",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "a0ba8f0336b0",
-   "title": "No more free rides in the lift as Cyprus tackles communal fee dodgers",
-   "link": "https://cyprus-mail.com/2026/10/22/no-more-free-rides-in-the-lift-as-cyprus-tackles-communal-fee-dodgers",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-22",
-   "summary": "Cyprus apartment owners could find it harder to sell a property while communal fees remain unpaid, under proposed reforms that would give management committees more leverage over outstanding bills and introduce a €20…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "6249e33314f2",
-   "title": "EU energy measures fall short of tackling high prices, warns Cypriot expert",
-   "link": "https://cyprus-mail.com/2026/10/22/eu-energy-measures-fall-short-of-tackling-high-prices-warns-cypriot-expert",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-22",
-   "summary": "European Union leaders have correctly identified high energy prices as a threat to households, industry and the wider economy, but their proposed response remains inadequate, energy systems expert Andreas Poullikkas has…",
-   "sectors": [
-    "energy",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "b0a5f0c96bfd",
-   "title": "Emirates showcases new accessible travel initiatives including Larnaca airport rehearsals",
-   "link": "https://cyprus-mail.com/2026/10/22/emirates-showcases-new-accessible-travel-initiatives-including-larnaca-airport-rehearsals",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-22",
-   "summary": "Emirates showcased new accessibility initiatives at the AccessAbilities Expo 2026 in Dubai, highlighting technologies and services designed to help passengers with disabilities travel with greater independence…",
-   "sectors": [
-    "infrastructure"
-   ],
-   "districts": [
-    "larnaca"
-   ],
-   "entries": [
-    "hermes-airports"
-   ]
-  },
-  {
-   "id": "e93c9d77ade2",
-   "title": "Paphos hosts German travel agents to boost year-round tourism",
-   "link": "https://cyprus-mail.com/2026/10/22/paphos-hosts-german-travel-agents-to-boost-year-round-tourism",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-22",
-   "summary": "The Paphos regional tourism board (Etap) is hosting a delegation of eight German travel agents as part of ongoing efforts to strengthen visitor numbers from Germany and promote the district as a leading year-round…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [
-    "paphos"
-   ],
-   "entries": []
-  },
-  {
-   "id": "5c1df3e2f2b9",
-   "title": "Turkey’s Fidan: No objection to GSI surveys, but send us a written notification",
-   "link": "https://cyprus-mail.com/2026/10/21/turkeys-fidan-no-objection-to-gsi-surveys-but-send-us-a-written-notification",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-21",
-   "summary": "Turkish Foreign Minister Hakan Fidan on Wednesday said that his country will not object to the undertaking of seabed surveys between Crete and Cyprus ahead of the construction of the planned Great Sea Interconnector…",
-   "sectors": [
-    "energy",
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": [
-    "great-sea-interconnector"
-   ]
   }
  ],
  "sources": [
@@ -4549,12 +4542,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 0
+   "count": 2
   },
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 3
+   "count": 1
   }
  ]
 };
