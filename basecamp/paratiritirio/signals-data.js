@@ -1,8 +1,82 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-22T14:15Z",
+ "updated": "2026-12-23T13:58Z",
  "items": [
+  {
+   "id": "bfc6f43f20ea",
+   "title": "Cyprus among routes receiving special Orthodox Christmas menus from Emirates",
+   "link": "https://cyprus-mail.com/2026/12/23/cyprus-among-routes-receiving-special-orthodox-christmas-menus-from-emirates",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-23",
+   "summary": "Emirates brings Christmas celebrations to flights, lounges and airports Emirates says it is preparing to carry more than 3.7 million passengers over the coming weekends, with a programme of festive food, entertainment…",
+   "sectors": [
+    "tourism",
+    "infrastructure"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "251cf0a6fd72",
+   "title": "CBC holds workshop on Eurosystem initiatives for tokenised financial markets",
+   "link": "https://cyprus-mail.com/2026/12/23/cbc-holds-workshop-on-eurosystem-initiatives-for-tokenised-financial-markets",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-23",
+   "summary": "The Central Bank of Cyprus (CBC) announced on Wednesday it recently held a workshop examining two Eurosystem initiatives designed to support the use of distributed ledger technology and tokenisation in European…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "038f7984ff03",
+   "title": "Cyprus regulator flags money laundering risks linked to sanctions circumvention",
+   "link": "https://cyprus-mail.com/2026/12/23/cyprus-regulator-flags-money-laundering-risks-linked-to-sanctions-circumvention",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-23",
+   "summary": "Authorities and banks map sanctions-bypass red flags in new Cyprus study Cyprus’ securities regulator has urged financial institutions and other regulated businesses to strengthen their checks for suspicious…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "b6d13209f70d",
+   "title": "Distressed debt keeps shrinking in Cyprus, but the NPL overhang barely budges",
+   "link": "https://cyprus-mail.com/2026/12/23/distressed-debt-keeps-shrinking-in-cyprus-but-the-npl-overhang-barely-budges",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-23",
+   "summary": "Cyprus’ credit servicing and loan acquisition sector recorded a further reduction in its loan portfolio during the third quarter of 2026, with the total contractual value of loans falling by €262 million to €19.01…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "54da88c23eed",
+   "title": "CySEC revises fees for investment firms, introducing clearer notification rules",
+   "link": "https://cyprus-mail.com/2026/12/23/cysec-revises-fees-for-investment-firms-introducing-clearer-notification-rules",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-23",
+   "summary": "The Cyprus Securities and Exchange Commission (CySEC) has published a revised fee framework for investment firms and regulated market operators, changing how annual charges are calculated while clarifying which…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "8a406fb5175a",
    "title": "Petrol prices drop in Cyprus, yet diesel inches up and annual costs stay steep",
@@ -102,6 +176,20 @@ PARATIRITIRIO.signals = {
    "summary": "Cyberattacks: A Threat No Organisation Can Afford to Ignore Imagine a single cyberattack bringing business operations to a standstill. Confidential information becomes inaccessible, customer data is exposed, essential…",
    "sectors": [
     "tech"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "f9de309bc033",
+   "title": "Permit delay is a construction cost, and the buyer pays for it",
+   "link": "https://cyprus-mail.com/2026/12/22/permit-delay-is-a-construction-cost-and-the-buyer-pays-for-it",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-22",
+   "summary": "On the PropertyTalk Podcast, SquareOne’s Dimitris Papadopoulos and Ask Wire’s Pavlos Loizou explain why housing in Cyprus is a speed problem, and what would make permits fast and predictable. The market is not slowing…",
+   "sectors": [
+    "real-estate"
    ],
    "districts": [],
    "entries": []
@@ -4405,97 +4493,6 @@ PARATIRITIRIO.signals = {
     "nicosia"
    ],
    "entries": []
-  },
-  {
-   "id": "6b8f26a8de6a",
-   "title": "Tourism competitiveness and connectivity to top Cyprus hotel summit agenda",
-   "link": "https://cyprus-mail.com/2026/10/27/tourism-competitiveness-and-connectivity-to-top-cyprus-hotel-summit-agenda",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-27",
-   "summary": "The Cyprus hoteliers association (Pasyxe) will bring together hospitality professionals, investors, airline representatives and policymakers in Nicosia on December 2, 2026, for its 47th Cyprus Hotel Summit and HORECA…",
-   "sectors": [
-    "tourism",
-    "finance"
-   ],
-   "districts": [
-    "nicosia"
-   ],
-   "entries": []
-  },
-  {
-   "id": "b3e8f8f6ed51",
-   "title": "Cyprus tourists are spending more, staying less and expecting the world",
-   "link": "https://cyprus-mail.com/2026/10/27/cyprus-tourists-are-spending-more-staying-less-and-expecting-the-world",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-27",
-   "summary": "Cyprus is earning more from tourists who are staying for shorter holidays, but new research suggests the island may need to offer considerably more than sunshine and beaches to keep visitors coming back in 2027. Tourism…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "6f43f9541531",
-   "title": "Cyprus tops EU for SME innovation but faces tougher test of turning ideas into business",
-   "link": "https://cyprusprofile.com/articles/cyprus-tops-eu-for-sme-innovation-but-faces-tougher-test-of-turning-ideas-into-business",
-   "source": "Cyprus Profile",
-   "feed": "Cyprus Profile",
-   "date": "2026-10-27",
-   "summary": "The warning comes as Cyprus leads the EU in innovation activity among smaller businesses, but continues to face difficulties attracting private investment and turning research into commercial growth. Speaking at the…",
-   "sectors": [
-    "tech",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "a506810ca116",
-   "title": "Cyprus resolves billions in NPLs through restructurings and settlements",
-   "link": "https://cyprus-mail.com/2026/10/26/cyprus-resolves-billions-in-npls-via-restructurings-and-settlements",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-26",
-   "summary": "Cyprus is dealing with billions of euros in troubled loans through restructuring and negotiated settlements rather than relying primarily on auctions, while a state-backed scheme allows vulnerable homeowners to remain…",
-   "sectors": [
-    "real-estate",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "7f3f0ce7690e",
-   "title": "Eni set to sign $1.8bn contracts for Kronos gas field infrastructure",
-   "link": "https://cyprus-mail.com/2026/10/26/eni-set-to-sign-1-8bn-contracts-for-kronos-gas-field-infrastructure",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-26",
-   "summary": "Italian energy company Eni is on Monday set to sign contracts worth $1.8 billion for the construction of the infrastructure which will allow for the natural gas in Cyprus’ Kronos gas field to be extracted from under the…",
-   "sectors": [
-    "energy",
-    "real-estate",
-    "infrastructure"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "66b4b08dfb46",
-   "title": "Beyond the beach: how Cyprus has become the EU’s fastest-growing startup ecosystem",
-   "link": "https://cyprusprofile.com/articles/beyond-the-beach-how-cyprus-has-become-the-eus-fastest-growing-startup-ecosystem",
-   "source": "Cyprus Profile",
-   "feed": "Cyprus Profile",
-   "date": "2026-10-26",
-   "summary": "A steady climb to the top Cyprus rose six places this year to 34th globally, joining the world’s top 35 startup nations. This marks its fifth consecutive year of improvement, after ranking 57th in 2021. For context…",
-   "sectors": [
-    "tech"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4517,7 +4514,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 11
+   "count": 12
   },
   {
    "name": "Invest Cyprus",
@@ -4547,7 +4544,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Shipping News",
    "ok": true,
-   "count": 1
+   "count": 0
   }
  ]
 };
