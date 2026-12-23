@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-22T14:23Z",
+ "updated": "2026-12-23T14:04Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -14,6 +14,32 @@ window.AKADIMIA_FEED = {
    "topics": [
     "energy-climate",
     "development-inequality"
+   ]
+  },
+  {
+   "id": "90f84015b508",
+   "title": "The Bank Underground Christmas Quiz 2026",
+   "link": "https://bankunderground.co.uk/2026/12/23/the-bank-underground-christmas-quiz-2026/",
+   "source": "Bank Underground (Bank of England staff blog)",
+   "school": null,
+   "date": "2026-12-23",
+   "summary": "Welcome to the annual Bank Underground Christmas Quiz! Hope you enjoy testing your knowledge on festive traditions with a (loose) connection to economics, finance and central banking. We wish all our readers a restful…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
+   ]
+  },
+  {
+   "id": "7f1547e49428",
+   "title": "The impact of financial innovations like blockchain is a matter of law",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/22/the-impact-of-financial-innovations-like-blockchain-is-a-matter-of-law/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-22",
+   "summary": "Legislation and regulation can enable, constrain or mandate the adoption of financial innovation. What financial transactions are permissible and the roles financial institutions play in them are determined by law and…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
    ]
   },
   {
@@ -49,7 +75,7 @@ window.AKADIMIA_FEED = {
    "source": "UCL research (via OpenAlex)",
    "school": "ucl",
    "date": "2026-12-21",
-   "summary": "Advances in Economics Management and Political Sciences · Zhengqing Shen",
+   "summary": "Advances in Economics, Management and Political Sciences · Zhengqing Shen",
    "kind": "research",
    "topics": [
     "development-inequality"
@@ -762,7 +788,7 @@ window.AKADIMIA_FEED = {
    "source": "UCL research (via OpenAlex)",
    "school": "ucl",
    "date": "2026-12-01",
-   "summary": "Advances in Economics Management and Political Sciences · Xunru Zhou",
+   "summary": "Advances in Economics, Management and Political Sciences · Xunru Zhou",
    "kind": "research",
    "topics": [
     "finance-markets"
@@ -1308,7 +1334,7 @@ window.AKADIMIA_FEED = {
    "source": "UCL research (via OpenAlex)",
    "school": "ucl",
    "date": "2026-11-17",
-   "summary": "Advances in Economics Management and Political Sciences · Wenyu Yuan",
+   "summary": "Advances in Economics, Management and Political Sciences · Wenyu Yuan",
    "kind": "research",
    "topics": [
     "finance-markets"
@@ -3733,7 +3759,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "name": "LSE International Development",
@@ -3763,7 +3789,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "name": "Skidmore research (via OpenAlex)",
