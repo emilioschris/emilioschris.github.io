@@ -1,8 +1,54 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-23T13:58Z",
+ "updated": "2026-12-24T14:01Z",
  "items": [
+  {
+   "id": "c788a981bc92",
+   "title": "Foreign buyers make up 7 in 10 property sales in Paphos",
+   "link": "https://cyprus-mail.com/2026/12/24/foreign-buyers-make-up-7-in-10-property-sales-in-paphos",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-24",
+   "summary": "Foreign buyers tighten grip on Cyprus real estate, surging nearly twice as fast as locals Foreign buyers drove much of the increase in Cyprus property transactions during the third quarter of 2026, with purchases by…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "paphos"
+   ],
+   "entries": [
+    "paphos-foreign-buyers"
+   ]
+  },
+  {
+   "id": "6daf5658afa8",
+   "title": "EU construction activity declines as Cyprus faces rising costs and strong demand",
+   "link": "https://cyprus-mail.com/2026/12/24/eu-construction-activity-declines-as-cyprus-faces-rising-costs-and-strong-demand",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: property",
+   "date": "2026-12-24",
+   "summary": "Construction output across the European Union fell by 2.7 per cent year-on-year in October 2026, while Cyprus continued to experience strong demand for new residential development alongside rising building material…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "7cb708d20b72",
+   "title": "Tourism industry faces uncertain outlook for 2027",
+   "link": "https://cyprus-mail.com/2026/12/24/tourism-industry-faces-uncertain-outlook-for-2027",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-24",
+   "summary": "Hotel bookings in Cyprus this December are around 20 per cent below levels recorded in previous years, while sluggish advance bookings for 2027 are raising concerns among tourism industry representatives. The lingering…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "bfc6f43f20ea",
    "title": "Cyprus among routes receiving special Orthodox Christmas menus from Emirates",
@@ -76,6 +122,24 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
+  },
+  {
+   "id": "7960d5a454e2",
+   "title": "Govt holds to Vasiliko deadline despite looming power shortfall",
+   "link": "https://cyprus-mail.com/2026/12/23/govt-holds-to-vasiliko-deadline-despite-looming-power-shortfall",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-23",
+   "summary": "Energy Minister Michael Damianos insisted on Wednesday that the delayed Vasiliko natural gas terminal would be completed by the end of 2029, despite warnings that Cyprus could face a 300MW electricity shortfall from the…",
+   "sectors": [
+    "energy"
+   ],
+   "districts": [
+    "larnaca"
+   ],
+   "entries": [
+    "vasilikos-lng"
+   ]
   },
   {
    "id": "8a406fb5175a",
@@ -4433,73 +4497,13 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "cfd2dfe4b94c",
-   "title": "Cyprus landlords rethink the Airbnb gamble as rents rise and rules tighten",
-   "link": "https://cyprus-mail.com/2026/10/27/cyprus-landlords-rethink-the-airbnb-gamble-as-rents-rise-and-rules-tighten",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-27",
-   "summary": "Cyprus landlords are taking a fresh look at whether holiday lets are really worth the trouble, as rising residential rents, changes to property taxation and tighter scrutiny of Airbnb-style accommodation begin to alter…",
-   "sectors": [
-    "tourism",
-    "real-estate",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "41767227e6d8",
-   "title": "Cyprus fuel sales climb 20.8 per cent month-on-month in September",
-   "link": "https://cyprus-mail.com/2026/10/27/cyprus-fuel-sales-climb-20-8-per-cent-month-on-month-in-september",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-27",
-   "summary": "Sales of petroleum products in Cyprus increased by 1.5 per cent year-on-year in September 2026, reaching 146,963 tonnes, as higher sales of motor gasoline, liquefied petroleum gas and aviation kerosene outweighed…",
-   "sectors": [
-    "energy"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "12df2fdadbb9",
-   "title": "Eni’s Brusco: Kronos field will produce 500 million cubic feet of gas per day",
-   "link": "https://cyprus-mail.com/2026/10/27/enis-brusco-kronos-field-will-produce-500-million-cubic-feet-of-gas-per-day",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-27",
-   "summary": "The amount of natural gas extracted from Cyprus’ Kronos gas field will reach a total of 500 million cubic feet per day, Italian energy company Eni’s chief operating officer of global natural resources Guido Brusco said…",
-   "sectors": [
-    "energy"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "0d7b87dd7ad8",
-   "title": "Louis proposes restructuring to separate hotel from group",
-   "link": "https://cyprus-mail.com/2026/10/27/louis-seeks-to-delist-after-proposed-hotel-restructuring",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-27",
-   "summary": "Louis plc has applied to the Nicosia District Court for permission to convene shareholder meetings to consider a proposed restructuring that would place the Louis Nausicaa Beach hotel under a new listed company…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [
-    "nicosia"
-   ],
-   "entries": []
   }
  ],
  "sources": [
   {
    "name": "Cyprus Mail: property",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "Cyprus Mail: energy",
