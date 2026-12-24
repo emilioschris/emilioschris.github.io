@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-23T14:04Z",
+ "updated": "2026-12-24T14:07Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -162,6 +162,19 @@ window.AKADIMIA_FEED = {
    ]
   },
   {
+   "id": "36c8e32e40a1",
+   "title": "Supporting and standardizing climate services in Europe and beyond: Climateurope2 final consortium synthesis report",
+   "link": "https://doi.org/10.5281/zenodo.25384089",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-18",
+   "summary": "Zenodo (CERN European Organization for Nuclear Research) · Asuncion St.Clair, Saioa Zorita, Eelco Kruizinga et al.",
+   "kind": "research",
+   "topics": [
+    "energy-climate"
+   ]
+  },
+  {
    "id": "c9b3e5262a2b",
    "title": "Understanding storytelling as legal practice in climate litigation",
    "link": "https://www.lse.ac.uk/granthaminstitute/news/understanding-storytelling-as-legal-practice-in-climate-litigation/",
@@ -304,19 +317,6 @@ window.AKADIMIA_FEED = {
    "kind": "research",
    "topics": [
     "finance-markets"
-   ]
-  },
-  {
-   "id": "b501ef6d4bb9",
-   "title": "Supporting and standardizing climate services in Europe and beyond: Climateurope2 final consortium synthesis report",
-   "link": "https://doi.org/10.5281/zenodo.25236346",
-   "source": "UCL research (via OpenAlex)",
-   "school": "ucl",
-   "date": "2026-12-15",
-   "summary": "Zenodo (CERN European Organization for Nuclear Research) · Asuncion St.Clair, Saioa Zorita, Eelco Kruizinga et al.",
-   "kind": "research",
-   "topics": [
-    "energy-climate"
    ]
   },
   {
@@ -3592,6 +3592,19 @@ window.AKADIMIA_FEED = {
   ],
   "silvia-ferrini": [
    {
+    "id": "afb95eb5dd58",
+    "title": "Consumer willingness to pay for local, sustainable, and fresh pelagic fish in Hawaiʻi: A discrete choice experiment",
+    "link": "https://doi.org/10.1016/j.marpol.2026.107400",
+    "source": "Silvia Ferrini",
+    "school": "ucl",
+    "date": "2026-12-23",
+    "summary": "Marine Policy · Kirsten L.L. Oleson, ʻAlohi Nakachi, Silvia Ferrini et al.",
+    "kind": "research",
+    "topics": [
+     "food-agriculture"
+    ]
+   },
+   {
     "id": "6abccd177322",
     "title": "The Comparative Travel Expenditure Method for Ecosystem Accounting",
     "link": "https://doi.org/10.1007/s10640-026-01109-x",
@@ -3642,17 +3655,6 @@ window.AKADIMIA_FEED = {
     "topics": [
      "food-agriculture"
     ]
-   },
-   {
-    "id": "732cb9a4262d",
-    "title": "Dispersion-induced status quo bias in pivot-designed choice experiment",
-    "link": "https://doi.org/10.1016/j.jocm.2026.100596",
-    "source": "Silvia Ferrini",
-    "school": "ucl",
-    "date": "2026-02-18",
-    "summary": "Journal of Choice Modelling · Fabio Cevenini, Sandra Notaro, Silvia Ferrini et al.",
-    "kind": "research",
-    "topics": []
    }
   ],
   "rodrigo-schneider": [
@@ -3789,7 +3791,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 28
+   "count": 27
   },
   {
    "name": "Skidmore research (via OpenAlex)",
