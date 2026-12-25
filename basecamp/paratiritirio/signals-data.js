@@ -1,8 +1,23 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-24T14:01Z",
+ "updated": "2026-12-25T13:58Z",
  "items": [
+  {
+   "id": "1c03351f9e6b",
+   "title": "Cyprus could cut electricity prices 56 per cent by 2040 through EU grid links",
+   "link": "https://cyprus-mail.com/2026/12/25/cyprus-could-cut-electricity-prices-56-per-cent-by-2040-through-eu-grid-links",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-25",
+   "summary": "Energy isolation carries heavy economic cost for Cyprus, expert says Cyprus could see its electricity prices fall by approximately 56 per cent by 2040 if planned European electricity interconnections are implemented…",
+   "sectors": [
+    "energy",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "c788a981bc92",
    "title": "Foreign buyers make up 7 in 10 property sales in Paphos",
@@ -4478,20 +4493,6 @@ PARATIRITIRIO.signals = {
    "feed": "Cyprus Mail: property",
    "date": "2026-10-27",
    "summary": "Resales of existing houses in Cyprus more than doubled in the third quarter of 2026, with transactions rising by 114.5 per cent compared with the previous quarter, as the secondary residential property market underwent…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "7c8b297cc593",
-   "title": "Dangerous buildings threaten lives and property values, warns Cyprus real estate chief",
-   "link": "https://cyprus-mail.com/2026/10/27/dangerous-buildings-threaten-lives-and-property-values-warns-cyprus-real-estate-chief",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-27",
-   "summary": "Abandoned, unsafe and heritage buildings across Cyprus are threatening public safety, undermining property values and holding back urban regeneration, with Cyprus Real Estate Agents Registration Council president…",
    "sectors": [
     "real-estate"
    ],
