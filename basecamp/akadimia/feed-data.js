@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-24T14:07Z",
+ "updated": "2026-12-26T13:28Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -3610,7 +3610,7 @@ window.AKADIMIA_FEED = {
     "link": "https://doi.org/10.1007/s10640-026-01109-x",
     "source": "Silvia Ferrini",
     "school": "ucl",
-    "date": "2026-08-01",
+    "date": "2026-08-05",
     "summary": "Environmental and Resource Economics · Alice Bartolini, Silvia Ferrini, Carlo Fezzi",
     "kind": "research",
     "topics": [
