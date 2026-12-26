@@ -1,8 +1,22 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-25T13:58Z",
+ "updated": "2026-12-26T13:21Z",
  "items": [
+  {
+   "id": "3cc1a9a31d29",
+   "title": "Cyprus investment firms told to improve communication with clients",
+   "link": "https://cyprus-mail.com/2026/12/26/cyprus-investment-firms-told-to-improve-communication-with-clients",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-26",
+   "summary": "Cyprus investment firms have been urged to review their agreements with professional clients and improve how they exchange transaction information, following new European guidelines aimed at reducing delays in the…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "1c03351f9e6b",
    "title": "Cyprus could cut electricity prices 56 per cent by 2040 through EU grid links",
@@ -4484,20 +4498,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "e2c0873b9776",
-   "title": "Resales of existing Cyprus houses more than double in third quarter",
-   "link": "https://cyprus-mail.com/2026/10/27/resales-of-existing-cyprus-houses-more-than-double-in-third-quarter",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-27",
-   "summary": "Resales of existing houses in Cyprus more than doubled in the third quarter of 2026, with transactions rising by 114.5 per cent compared with the previous quarter, as the secondary residential property market underwent…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4514,7 +4514,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "name": "Cyprus Mail: banking and finance",
