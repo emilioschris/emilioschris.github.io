@@ -1,8 +1,39 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-26T13:21Z",
+ "updated": "2026-12-27T13:31Z",
  "items": [
+  {
+   "id": "010a32d0e2b3",
+   "title": "Artificial intelligence seen as key to Cyprus becoming regional energy hub",
+   "link": "https://cyprus-mail.com/2026/12/27/ai-seen-as-key-to-cyprus-becoming-regional-energy-hub",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: energy",
+   "date": "2026-12-27",
+   "summary": "Cyprus’ energy future hinges on AI and interconnections, says former CERA chief Artificial intelligence could play a crucial role in transforming Cyprus’ energy sector, helping the country overcome the limitations of…",
+   "sectors": [
+    "tech",
+    "energy"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "fc9862f4901b",
+   "title": "Bank of Cyprus suspends services after suspected cyberattack",
+   "link": "https://cyprus-mail.com/2026/12/27/bank-of-cyprus-suspends-services-after-suspected-cyberattack",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-27",
+   "summary": "Bank of Cyprus has temporarily suspended online banking and other services after detecting suspicious activity which may be connected to a cyberattack. The bank said its cybersecurity team had acted immediately…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
   {
    "id": "3cc1a9a31d29",
    "title": "Cyprus investment firms told to improve communication with clients",
@@ -4470,34 +4501,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "aab31d366f8a",
-   "title": "Cyprus and China explore new trade and investment opportunities",
-   "link": "https://cyprusprofile.com/articles/cyprus-and-china-explore-new-trade-and-investment-opportunities",
-   "source": "Cyprus Profile",
-   "feed": "Cyprus Profile",
-   "date": "2026-10-29",
-   "summary": "The China-Cyprus Subnational Exchange and Cooperation Forum and Business Forum, organised by Keve in cooperation with the Chinese embassy and the Cyprus-China Business Association on Tuesday, brought together business…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "e7191faf0abe",
-   "title": "CySEC highlights new EU rules on sustainability and ownership reporting",
-   "link": "https://cyprus-mail.com/2026/10/28/cysec-highlights-new-eu-rules-on-sustainability-and-ownership-reporting",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-28",
-   "summary": "The Cyprus Securities and Exchange Commission (CySEC) has urged financial firms and investment managers to follow new European guidance on sustainability claims and prepare for standardised reporting of company…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4509,7 +4512,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "name": "Cyprus Mail: tourism",
@@ -4519,7 +4522,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Invest Cyprus",
