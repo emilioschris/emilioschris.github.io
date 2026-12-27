@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-26T13:28Z",
+ "updated": "2026-12-27T13:40Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -3791,7 +3791,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "name": "Skidmore research (via OpenAlex)",
