@@ -1,7 +1,7 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-27T13:31Z",
+ "updated": "2026-12-28T16:53Z",
  "items": [
   {
    "id": "010a32d0e2b3",
@@ -4522,7 +4522,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 11
+   "count": 10
   },
   {
    "name": "Invest Cyprus",
