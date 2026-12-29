@@ -1,8 +1,70 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-28T16:53Z",
+ "updated": "2026-12-29T15:10Z",
  "items": [
+  {
+   "id": "4912ffe90734",
+   "title": "Foreign tourists flock to Cyprus’ Christmas villages",
+   "link": "https://cyprus-mail.com/2026/12/29/foreign-tourists-flock-to-cyprus-christmas-villages",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-29",
+   "summary": "Cyprus Christmas villages battle weather to keep holiday momentum Cyprus’ Christmas villages have attracted more foreign tourists this year, with community leaders in Fikardou, Kakopetria and Kalopanayiotis reporting…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "df7c4098d91f",
+   "title": "Nicosia tourism board appoints new chairman",
+   "link": "https://cyprus-mail.com/2026/12/29/nicosia-tourism-board-appoints-new-chairman",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-29",
+   "summary": "Akis Kelepeshis has been appointed chairman of the Nicosia regional tourism board (Etap), succeeding Theodoros Kringou, who had held the position since November 2020. Kelepeshis is co-founder of Kinisis Travel and…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [
+    "nicosia"
+   ],
+   "entries": []
+  },
+  {
+   "id": "f0b7a2e518fe",
+   "title": "CBC sets higher capital buffers for four systemically important banks",
+   "link": "https://cyprus-mail.com/2026/12/29/cbc-sets-higher-capital-buffers-for-four-systemically-important-banks",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-29",
+   "summary": "Bank of Cyprus faces highest additional capital requirement among systemic banks The Central Bank of Cyprus (CBC) has designated the Bank of Cyprus, Eurobank, Alpha Bank Cyprus and the National Bank of Greece (Cyprus)…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus",
+    "eurobank-hellenic"
+   ]
+  },
+  {
+   "id": "4ab502ae65ca",
+   "title": "Cyprus investment firms brace for on-site AI inspections",
+   "link": "https://cyprus-mail.com/2026/12/29/cyprus-investment-firms-brace-for-on-site-ai-inspections",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-29",
+   "summary": "CySEC launches review of AI use across investment services The Cyprus Securities and Exchange Commission (CySEC) will examine how investment firms use artificial intelligence (AI) in their services during 2027, focusing…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "010a32d0e2b3",
    "title": "Artificial intelligence seen as key to Cyprus becoming regional energy hub",
@@ -4437,70 +4499,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "b8ba1292a805",
-   "title": "CBC sets reference interest rate at 11.60 per cent",
-   "link": "https://cyprus-mail.com/2026/10/30/cbc-sets-reference-interest-rate-at-11-60-per-cent",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-30",
-   "summary": "The Central Bank of Cyprus (CBC) set the reference interest rate at 11.60 per cent on Friday, under provisions of the Criminal Code aimed at preventing excessive charges on loans. The rate is determined under Article…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": [
-    "bank-of-cyprus"
-   ]
-  },
-  {
-   "id": "72b82293767b",
-   "title": "CBC governor warns prolonged energy shock threatens inflation outlook",
-   "link": "https://cyprus-mail.com/2026/10/30/cbc-governor-warns-prolonged-energy-shock-threatens-inflation-outlook",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-30",
-   "summary": "Patsalides says Cyprus must remain vigilant as inflation risks rise Central Bank of Cyprus governor Christodoulos Patsalides has warned that a prolonged energy shock is intensifying inflationary pressures and increasing…",
-   "sectors": [
-    "energy",
-    "finance"
-   ],
-   "districts": [],
-   "entries": [
-    "bank-of-cyprus"
-   ]
-  },
-  {
-   "id": "8775657c7cef",
-   "title": "Bank of Cyprus shares top market interest as retail investing gains ground",
-   "link": "https://cyprus-mail.com/2026/10/30/bank-of-cyprus-shares-lead-as-retail-investing-gains-ground-on-the-island",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-30",
-   "summary": "Investment platform Wealthyhood has recorded a five-fold increase in investors and an eight-fold rise in client assets in Cyprus between June and September 2026, with data from its partnership with the Bank of Cyprus…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": [
-    "bank-of-cyprus"
-   ]
-  },
-  {
-   "id": "e90f4316f8cc",
-   "title": "Cyprus regulator steps up campaign against digital investment fraud",
-   "link": "https://cyprus-mail.com/2026/10/29/cyprus-regulator-steps-up-campaign-against-digital-investment-fraud",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-29",
-   "summary": "CySEC warns investors about AI-generated scams and false advice The Cyprus Securities and Exchange Commission (CySEC) has stepped up efforts to protect investors from online scams and artificial intelligence-generated…",
-   "sectors": [
-    "tech",
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4512,17 +4510,17 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 13
+   "count": 15
   },
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "name": "Invest Cyprus",
