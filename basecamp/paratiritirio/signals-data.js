@@ -1,8 +1,70 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-29T15:10Z",
+ "updated": "2026-12-30T14:29Z",
  "items": [
+  {
+   "id": "80c0684d73f2",
+   "title": "UK and Israeli arrivals fall as Cyprus tourism revenue dips from last year",
+   "link": "https://cyprus-mail.com/2026/12/30/uk-and-israeli-arrivals-fall-as-cyprus-tourism-revenue-dips-from-last-year",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-30",
+   "summary": "Cyprus tourism revenue rises in October but remains down for 2026 Cyprus recorded tourism revenue of €470.80 million in October 2026, up 2.7 per cent year-on-year, but earnings for the first ten months remained below…",
+   "sectors": [
+    "tourism"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "1e8a544d1538",
+   "title": "Cyprus bank deposits reach €60.6bn despite November decline — lending surges",
+   "link": "https://cyprus-mail.com/2026/12/30/cyprus-bank-deposits-reach-e60-6bn-despite-november-decline-lending-surges",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-30",
+   "summary": "Deposits in Cyprus banks fell by €209.6 million in November 2026, while lending recorded a strong increase of €381 million, according to figures released by the Central Bank of Cyprus (CBC) on Wednesday. The figures…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "8881db315b05",
+   "title": "Cyprus banking sector urged to strengthen defences against cyberattacks",
+   "link": "https://cyprus-mail.com/2026/12/30/cyprus-banking-sector-urged-to-strengthen-defences-against-cyberattacks",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-30",
+   "summary": "Bank of Cyprus incident sparks calls for more resilient banking systems The temporary suspension of several Bank of Cyprus services following a suspected cyberattack on Sunday highlights the need for banks to maintain…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "590473f2fc96",
+   "title": "Russia and US lead Cyprus’ overseas portfolio investments as assets rise",
+   "link": "https://cyprus-mail.com/2026/12/30/russia-and-us-lead-cyprus-overseas-portfolio-investments-as-assets-rise",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-30",
+   "summary": "Cyprus residents hold €69.45bn in overseas portfolio investments The Central Bank of Cyprus (CBC) has reported that Cyprus residents’ portfolio investments abroad increased in 2025, with Russia and the United States…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
   {
    "id": "4912ffe90734",
    "title": "Foreign tourists flock to Cyprus’ Christmas villages",
@@ -4442,63 +4504,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "e70d514d406f",
-   "title": "Israelis turn to Cyprus for concerts as international acts shun home stages",
-   "link": "https://cyprus-mail.com/2026/10/30/israelis-turn-to-cyprus-for-concerts-as-international-acts-shun-home-stages",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-30",
-   "summary": "Cyprus is increasingly being chosen by Israelis as a destination for live music, with tourism firms reporting on Friday that the lack of international artists performing in Israel is driving demand for festivals and…",
-   "sectors": [
-    "tourism",
-    "real-estate"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "f531498cda8f",
-   "title": "Brits pull back, Israelis pour in – Cyprus tourism ends August €20m down",
-   "link": "https://cyprus-mail.com/2026/10/30/brits-pull-back-israelis-pour-in-cyprus-tourism-ends-august-e20m-down",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: tourism",
-   "date": "2026-10-30",
-   "summary": "Cyprus tourism revenue fell by 3.4 per cent year-on-year in August to €562 million, as fewer tourists and shorter stays weighed on earnings despite an increase in average daily spending, according to figures released by…",
-   "sectors": [
-    "tourism"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "5be232d36fbf",
-   "title": "Cyprus household debt falls to €20bn as corporate debt reaches €41.7bn",
-   "link": "https://cyprus-mail.com/2026/10/30/cyprus-household-debt-falls-to-e20bn-as-corporate-debt-reaches-e41-7bn",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-30",
-   "summary": "Cyprus household debt stood at €20 billion, equivalent to 53 per cent of gross domestic product (GDP), at the end of June 2026, while debt among non-financial companies reached €41.7 billion, or 111 per cent of GDP…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "df936c976c18",
-   "title": "Alpha Bank reports €779m normalised profit in first nine months of 2026",
-   "link": "https://cyprus-mail.com/2026/10/30/alpha-bank-reports-e779m-normalised-profit-in-first-nine-months-of-2026",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-10-30",
-   "summary": "Alpha Bank’s international operations recorded a normalised net profit of €79 million in the first nine months of 2026, up 13 per cent year-on-year, while the Greek banking group’s Cyprus operations incurred €17.5…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4520,7 +4525,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: banking and finance",
    "ok": true,
-   "count": 11
+   "count": 13
   },
   {
    "name": "Invest Cyprus",
