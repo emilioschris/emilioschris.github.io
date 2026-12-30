@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-27T13:40Z",
+ "updated": "2026-12-30T14:33Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -14,6 +14,32 @@ window.AKADIMIA_FEED = {
    "topics": [
     "energy-climate",
     "development-inequality"
+   ]
+  },
+  {
+   "id": "4311f8a61955",
+   "title": "Asymmetry and heterogeneity in inter-industry productivity spillovers",
+   "link": "https://doi.org/10.1093/icc/dtag062",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-29",
+   "summary": "Industrial and Corporate Change · Gaurav Gopal Bairy, Prateek Raj, Sai Krishna Yayavaram",
+   "kind": "research",
+   "topics": [
+    "development-inequality"
+   ]
+  },
+  {
+   "id": "9df2285921d6",
+   "title": "Mapping Trouble Spots in Ukraine’s Grain Export Trade at the Turn of the Twentieth Century",
+   "link": "https://doi.org/10.14746/sho.2026.44.2.010",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-28",
+   "summary": "Studia Historiae Oeconomicae · Volodymyr Kulikov",
+   "kind": "research",
+   "topics": [
+    "food-agriculture"
    ]
   },
   {
@@ -3791,7 +3817,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "Skidmore research (via OpenAlex)",
