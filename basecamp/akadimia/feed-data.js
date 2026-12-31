@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-30T14:33Z",
+ "updated": "2026-12-31T14:44Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -14,6 +14,19 @@ window.AKADIMIA_FEED = {
    "topics": [
     "energy-climate",
     "development-inequality"
+   ]
+  },
+  {
+   "id": "2a74d2361afd",
+   "title": "Why value-for-money should be the Bank of England’s new year resolution for 2027",
+   "link": "https://blogs.lse.ac.uk/businessreview/2026/12/30/why-value-for-money-should-be-the-bank-of-englands-new-year-resolution-for-2027/",
+   "source": "LSE Business Review",
+   "school": "lse",
+   "date": "2026-12-30",
+   "summary": "Britain’s quantitative easing programme proved considerably more expensive than those of other major central banks. Costas Milas and Christopher Mahon examine how the Bank of England’s narrow remit shaped its decisions…",
+   "kind": "blog",
+   "topics": [
+    "finance-markets"
    ]
   },
   {
@@ -3657,6 +3670,19 @@ window.AKADIMIA_FEED = {
     ]
    },
    {
+    "id": "64cd95f1988d",
+    "title": "Deflators and Ecosystem Services",
+    "link": "https://www.repository-escoe.com/id/eprint/110/1/ESCoE%20DP%202026-07.pdf",
+    "source": "Silvia Ferrini",
+    "school": "ucl",
+    "date": "2026-06-16",
+    "summary": "RePEc: Research Papers in Economics · Alice Bartolini, Joe Grice, Paul Ekins et al.",
+    "kind": "research",
+    "topics": [
+     "food-agriculture"
+    ]
+   },
+   {
     "id": "5c32b6671efb",
     "title": "Towards a holistic approach to natural capital accounting: The CAN − Complementary Accounting Network- for marine and coastal resources",
     "link": "https://doi.org/10.1016/j.ecoser.2026.101864",
@@ -3664,19 +3690,6 @@ window.AKADIMIA_FEED = {
     "school": "ucl",
     "date": "2026-05-14",
     "summary": "Ecosystem Services · R. Kerry Turner, Valentina Di Gennaro, Alice Bartolini et al.",
-    "kind": "research",
-    "topics": [
-     "food-agriculture"
-    ]
-   },
-   {
-    "id": "c0321b29316d",
-    "title": "Fishery rent: a spatial and species level analysis for marine policy",
-    "link": "https://doi.org/10.3897/arphapreprints.e197291",
-    "source": "Silvia Ferrini",
-    "school": "ucl",
-    "date": "2026-04-27",
-    "summary": "Valentina Di Gennaro, Gaetano Grilli, Silvia Ferrini et al.",
     "kind": "research",
     "topics": [
      "food-agriculture"
@@ -3787,7 +3800,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "LSE Business Review",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "name": "LSE International Development",
@@ -3817,7 +3830,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 29
+   "count": 28
   },
   {
    "name": "Skidmore research (via OpenAlex)",
