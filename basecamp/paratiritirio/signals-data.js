@@ -1,8 +1,52 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-30T14:29Z",
+ "updated": "2026-12-31T14:41Z",
  "items": [
+  {
+   "id": "1b66b0032dc4",
+   "title": "Cyprus short-term rental demand eases as supply increases — Protaras most expensive",
+   "link": "https://cyprus-mail.com/2026/12/31/cyprus-short-term-rental-demand-eases-as-supply-increases-protaras-most-expensive",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: tourism",
+   "date": "2026-12-31",
+   "summary": "Winter bookings support Cyprus short-term rentals as summer demand dips Cyprus’ short-term rental market continued expanding in 2026, but demand softened, occupancy fell and growth shifted towards the winter months…",
+   "sectors": [
+    "real-estate"
+   ],
+   "districts": [
+    "famagusta"
+   ],
+   "entries": []
+  },
+  {
+   "id": "02a55766bee5",
+   "title": "Cyprus banks record €718 million in profits — assets rise to €73.7 billion",
+   "link": "https://cyprus-mail.com/2026/12/31/cyprus-banks-record-e718-million-in-profits-assets-rise-to-e73-7-billion",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-31",
+   "summary": "Profitability across Cyprus’ banking sector increased marginally to €718 million in the first nine months of 2026, while total banking assets expanded by 3.3 per cent during the third quarter, according to figures…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
+  {
+   "id": "8f8675d80a25",
+   "title": "Cyprus banking sector NPL ratio edges lower to 1.5 per cent in September",
+   "link": "https://cyprus-mail.com/2026/12/31/cyprus-banking-sector-npl-ratio-edges-lower-to-1-5-per-cent-in-september",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2026-12-31",
+   "summary": "The non-performing loan ratio of Cyprus’ banking sector edged down to 1.5 per cent at the end of September 2026, from 1.6 per cent three months earlier, according to updated figures published by the Central Bank of…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "80c0684d73f2",
    "title": "UK and Israeli arrivals fall as Cyprus tourism revenue dips from last year",
@@ -4456,54 +4500,6 @@ PARATIRITIRIO.signals = {
    ],
    "districts": [],
    "entries": []
-  },
-  {
-   "id": "128229be6945",
-   "title": "Ayia Napa Marina announces key changes to its executive leadership team",
-   "link": "https://cyprusshippingnews.com/2026/11/02/ayia-napa-marina-announces-key-changes-to-its-executive-leadership-team/",
-   "source": "Cyprus Shipping News",
-   "feed": "Cyprus Shipping News",
-   "date": "2026-11-02",
-   "summary": "Ayia Napa Marina announces key changes to its executive leadership team, including the appointment of Anthony John Scholes as Chief […]",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [
-    "famagusta"
-   ],
-   "entries": [
-    "ayia-napa-marina"
-   ]
-  },
-  {
-   "id": "56a48e75e0ba",
-   "title": "Safety measures overlooked in smaller construction jobs, warns Cyprus official",
-   "link": "https://cyprus-mail.com/2026/10/31/safety-measures-overlooked-in-smaller-construction-jobs-warns-cyprus-official",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: property",
-   "date": "2026-10-31",
-   "summary": "Working at height remains the most frequent cause of workplace accidents in Cyprus, the Labour Inspection Department has warned, following a serious incident at a factory in Larnaca that left a 31-year-old worker…",
-   "sectors": [
-    "real-estate"
-   ],
-   "districts": [
-    "larnaca"
-   ],
-   "entries": []
-  },
-  {
-   "id": "f7d8cd199589",
-   "title": "Cyprus household electricity prices remain above pre-crisis levels",
-   "link": "https://cyprus-mail.com/2026/10/30/cyprus-household-electricity-prices-remain-above-pre-crisis-levels",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: energy",
-   "date": "2026-10-30",
-   "summary": "Household electricity prices in Cyprus fell to €0.26 per kilowatt-hour in the first half of 2026, according to Eurostat data, easing from their energy-crisis peak but remaining significantly above pre-crisis levels as…",
-   "sectors": [
-    "energy"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4515,12 +4511,12 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Mail: energy",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Cyprus Mail: tourism",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "name": "Cyprus Mail: banking and finance",
@@ -4550,7 +4546,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "name": "Cyprus Shipping News",
