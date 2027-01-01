@@ -1,6 +1,6 @@
 /* Written by tools/update_feed.py once a day. Don't edit by hand: it will be overwritten. */
 window.AKADIMIA_FEED = {
- "updated": "2026-12-31T14:44Z",
+ "updated": "2027-01-01T15:10Z",
  "items": [
   {
    "id": "25757d8770bf",
@@ -14,6 +14,33 @@ window.AKADIMIA_FEED = {
    "topics": [
     "energy-climate",
     "development-inequality"
+   ]
+  },
+  {
+   "id": "674a4eda4597",
+   "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+   "link": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+   "source": "Carbon Brief",
+   "school": null,
+   "date": "2027-01-01",
+   "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data…",
+   "kind": "news",
+   "topics": [
+    "energy-climate",
+    "climate-tech"
+   ]
+  },
+  {
+   "id": "d310d0e3f5c4",
+   "title": "Early energy transition in India drives deeper decarbonization with lower cost",
+   "link": "https://doi.org/10.26599/cs.2026.9510013",
+   "source": "UCL research (via OpenAlex)",
+   "school": "ucl",
+   "date": "2026-12-31",
+   "summary": "Carbonsphere · Yiting Xu, Shuping Li, Chuan Zhang et al.",
+   "kind": "research",
+   "topics": [
+    "energy-climate"
    ]
   },
   {
@@ -3830,7 +3857,7 @@ window.AKADIMIA_FEED = {
   {
    "name": "UCL research (via OpenAlex)",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "Skidmore research (via OpenAlex)",
