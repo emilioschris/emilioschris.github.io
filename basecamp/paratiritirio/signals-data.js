@@ -1,7 +1,7 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2026-12-31T14:41Z",
+ "updated": "2027-01-01T15:05Z",
  "items": [
   {
    "id": "1b66b0032dc4",
@@ -4520,8 +4520,8 @@ PARATIRITIRIO.signals = {
   },
   {
    "name": "Cyprus Mail: banking and finance",
-   "ok": true,
-   "count": 13
+   "ok": false,
+   "error": "HTTP Error 503: Service Unavailable"
   },
   {
    "name": "Invest Cyprus",
@@ -4546,7 +4546,7 @@ PARATIRITIRIO.signals = {
   {
    "name": "Cyprus Profile",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "name": "Cyprus Shipping News",
