@@ -1,8 +1,39 @@
 /* Written by tools/update_signals.py once a day. Don't edit by hand: it will be overwritten. */
 window.PARATIRITIRIO = window.PARATIRITIRIO || {};
 PARATIRITIRIO.signals = {
- "updated": "2027-01-01T15:05Z",
+ "updated": "2027-01-02T13:52Z",
  "items": [
+  {
+   "id": "b00c0c8554f0",
+   "title": "Cyberattack wave hits Cyprus and abroad as central bank warns of frozen banking services",
+   "link": "https://cyprus-mail.com/2027/01/01/cyberattack-wave-hits-cyprus-and-abroad-as-central-bank-warns-of-frozen-banking-services",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2027-01-01",
+   "summary": "Rising cyber threats put banking and payment services on alert The Central Bank of Cyprus (CBC) has warned of a recent increase in cyberattacks in Cyprus and internationally, urging banks and payment service providers…",
+   "sectors": [
+    "finance"
+   ],
+   "districts": [],
+   "entries": [
+    "bank-of-cyprus"
+   ]
+  },
+  {
+   "id": "353858ac4b72",
+   "title": "AI valuations and increased borrowing pose risks to financial stability",
+   "link": "https://cyprus-mail.com/2027/01/01/ai-valuations-and-increased-borrowing-pose-risks-to-financial-stability",
+   "source": "Cyprus Mail",
+   "feed": "Cyprus Mail: banking and finance",
+   "date": "2027-01-01",
+   "summary": "Cyprus singled out in Schnabel’s call for greater female representation Outgoing European Central Bank (ECB) Executive Board member Isabel Schnabel has warned that elevated valuations of artificial intelligence…",
+   "sectors": [
+    "tech",
+    "finance"
+   ],
+   "districts": [],
+   "entries": []
+  },
   {
    "id": "1b66b0032dc4",
    "title": "Cyprus short-term rental demand eases as supply increases — Protaras most expensive",
@@ -4472,34 +4503,6 @@ PARATIRITIRIO.signals = {
    "entries": [
     "eurobank-hellenic"
    ]
-  },
-  {
-   "id": "0b2e1a43c0f0",
-   "title": "Eight-day cyberattack highlights risks for Cyprus financial firms",
-   "link": "https://cyprus-mail.com/2026/11/02/eight-day-cyberattack-highlights-risks-for-cyprus-financial-firms",
-   "source": "Cyprus Mail",
-   "feed": "Cyprus Mail: banking and finance",
-   "date": "2026-11-02",
-   "summary": "Financial institutions in Cyprus face growing risks from prolonged cyberattacks, after a distributed denial-of-service (DDoS) attack targeting a bank lasted 200 hours in the third quarter of 2026, according to…",
-   "sectors": [
-    "finance"
-   ],
-   "districts": [],
-   "entries": []
-  },
-  {
-   "id": "b63f549e4b6a",
-   "title": "Yiannis Tinis: “Cyprus has strong people and a growing technology ecosystem, but we need to continuously invest in developing the skills of tomorrow”",
-   "link": "https://www.investcyprus.org.cy/yiannis-tinis-quot-cyprus-has-strong-people-and-a-growing-technology-ecosystem-but-we-need-to-continuously-invest-in-developing-the-skills-of-tomorrow-quot/",
-   "source": "Invest Cyprus",
-   "feed": "Invest Cyprus",
-   "date": "2026-11-02",
-   "summary": "",
-   "sectors": [
-    "tech"
-   ],
-   "districts": [],
-   "entries": []
   }
  ],
  "sources": [
@@ -4520,8 +4523,8 @@ PARATIRITIRIO.signals = {
   },
   {
    "name": "Cyprus Mail: banking and finance",
-   "ok": false,
-   "error": "HTTP Error 503: Service Unavailable"
+   "ok": true,
+   "count": 10
   },
   {
    "name": "Invest Cyprus",
